@@ -521,6 +521,69 @@
    "desc": "Convert CGPA to percentage and understand distinction, first class and pass marks.",
    "icon": "📝",
    "glyph": "notebook-pen"
+  },
+  {
+   "slug": "passing-marks",
+   "name": "Passing marks out of 50, 70, 75, 80 and 100",
+   "desc": "The minimum marks to pass at 33%, 35% and 40%, with first class and distinction marks.",
+   "icon": "📝",
+   "glyph": "graduation-cap"
+  },
+  {
+   "slug": "cgpa-to-percentage",
+   "name": "CGPA to percentage: official formulas",
+   "desc": "CBSE, VTU, SPPU and Mumbai University formulas compared, with worked examples.",
+   "icon": "📝",
+   "glyph": "graduation-cap"
+  },
+  {
+   "slug": "sgpa-to-percentage",
+   "name": "SGPA to percentage, and SGPA vs CGPA",
+   "desc": "How to calculate SGPA from credits, CGPA from SGPA, and convert both to a percentage.",
+   "icon": "📝",
+   "glyph": "graduation-cap"
+  },
+  {
+   "slug": "how-to-calculate-percentage-of-marks",
+   "name": "How to calculate percentage of marks",
+   "desc": "One subject, all subjects, best of five and weighted marks, step by step.",
+   "icon": "📝",
+   "glyph": "percent"
+  },
+  {
+   "slug": "characters-to-words",
+   "name": "How many words is 750 characters?",
+   "desc": "Characters to words tables, platform limits and why Hindi text counts differently.",
+   "icon": "📝",
+   "glyph": "type"
+  },
+  {
+   "slug": "flesch-reading-ease",
+   "name": "Flesch Reading Ease, explained",
+   "desc": "The two readability formulas, the score table and a before-and-after rewrite.",
+   "icon": "📝",
+   "glyph": "glasses"
+  },
+  {
+   "slug": "meta-title-description-length",
+   "name": "Meta title and description length in 2026",
+   "desc": "What Google says, why pixels matter, and how to write titles that get clicks.",
+   "icon": "📝",
+   "glyph": "search-code"
+  },
+  {
+   "slug": "ideal-weight-for-height-chart",
+   "name": "Ideal weight for height chart in kg",
+   "desc": "Healthy weight from 150 to 190 cm using the Indian BMI range of 18.5 to 22.9.",
+   "icon": "📝",
+   "glyph": "ruler"
+  },
+  {
+   "slug": "education-loan-emi",
+   "name": "Education loan EMI, moratorium and Section 80E",
+   "desc": "How the EMI is worked out, what the moratorium adds and how the tax deduction works.",
+   "icon": "📝",
+   "glyph": "credit-card"
   }
  ]
 }

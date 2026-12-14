@@ -502,3 +502,7 @@ ins.adsbygoogle{display:block;margin:24px auto;max-width:var(--max)}
 .wtk-footer-meta{display:flex;flex-wrap:wrap;gap:8px 20px}
 .wtk-footer-meta a{font-size:.82rem;color:var(--text-2)}
 .tool-breadcrumb a{display:inline-flex;align-items:center;gap:6px}.tool-breadcrumb a svg{color:var(--gold)}
+/* Calculator results go stale when inputs change until Calculate is pressed again */
+.wtk-stale{opacity:.45;filter:saturate(.6);transition:opacity var(--dur-2)}
+.wtk-stale::before{content:"Inputs changed. Press Calculate to update.";display:block;font:600 .78rem var(--font-sans);color:var(--gold);margin-bottom:12px;text-align:center}
+.wtk-calc-btn{margin-top:20px;width:100%}

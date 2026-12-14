@@ -506,3 +506,42 @@ ins.adsbygoogle{display:block;margin:24px auto;max-width:var(--max)}
 .wtk-stale{opacity:.45;filter:saturate(.6);transition:opacity var(--dur-2)}
 .wtk-stale::before{content:"Inputs changed. Press Calculate to update.";display:block;font:600 .78rem var(--font-sans);color:var(--gold);margin-bottom:12px;text-align:center}
 .wtk-calc-btn{margin-top:20px;width:100%}
+
+/* ===== Header + footer colour bands (Dec 2026) =====
+   Header: navy → black → navy tonal band with a gold hairline, sits flush on the hero.
+   Footer: three tonal bands (navy glow → ink → black base strip) with gold section labels. */
+.wtk-header{
+  background:
+    linear-gradient(90deg,rgba(20,33,61,.94) 0%,rgba(7,13,26,.9) 38%,rgba(4,7,14,.88) 62%,rgba(20,33,61,.94) 100%);
+  border-bottom:0;
+  box-shadow:0 10px 30px -18px rgba(0,0,0,.9);
+}
+.wtk-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent 0%,rgba(252,163,17,.15) 15%,rgba(252,163,17,.7) 50%,rgba(252,163,17,.15) 85%,transparent 100%)}
+.wtk-nav a:hover{color:var(--gold-2)}
+@media (max-width:900px){
+  .wtk-nav{background:linear-gradient(180deg,#0C1527 0%,#04070E 100%);border-bottom:1px solid rgba(252,163,17,.35)}
+}
+/* Hero meets the header: no empty band; the body glow now starts right under the bar */
+body{background-image:
+    radial-gradient(1100px 560px at 85% 0,color-mix(in srgb,var(--accent) 10%,transparent),transparent 70%),
+    radial-gradient(900px 520px at -10% 0,rgba(20,33,61,.95),transparent 70%)}
+.hub-hero{padding-top:36px}
+.cat-hero{padding-top:36px}
+.tool-hero{padding-top:28px}
+@media (max-width:640px){.hub-hero{padding-top:24px}.cat-hero{padding-top:24px}.tool-hero{padding-top:20px}}
+
+.wtk-footer{
+  background:
+    radial-gradient(700px 260px at 12% 0,rgba(252,163,17,.10),transparent 70%),
+    radial-gradient(900px 320px at 90% 10%,rgba(20,33,61,.9),transparent 70%),
+    linear-gradient(180deg,#0C1527 0%,#070D1A 45%,#000 100%);
+}
+.wtk-footer h2{color:var(--gold)}
+.wtk-footer-inner{padding-bottom:0}
+.wtk-footer-bottom{position:relative;padding:20px 0 24px;border-top:0;background:#0C1527;
+  box-shadow:0 0 0 100vmax #0C1527;clip-path:inset(0 -100vmax)}
+.wtk-footer-bottom::before{content:"";position:absolute;top:0;left:-100vmax;right:-100vmax;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(252,163,17,.45) 50%,transparent)}
+@media (min-width:901px){.hub-hero{align-items:start}.hub-hero-copy{padding-top:12px}}
+.wtk-header::after{background:linear-gradient(90deg,transparent 0%,rgba(252,163,17,.25) 15%,rgba(252,163,17,.85) 50%,rgba(252,163,17,.25) 85%,transparent 100%)}

@@ -1,326 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRK4J620DC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-YRK4J620DC');
-</script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5101151033081308"
-     crossorigin="anonymous"></script>
-  <meta charset="UTF-8"/>
-  <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
-  <link rel="canonical" href="https://webtoolskit.github.io/students/index.html"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Free Student Tools — CGPA, Attendance, NEET & More | WebToolsKit</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Student Tools — CGPA, Attendance, NEET &amp; More | WebToolsKit</title>
 <meta name="description" content="9 free tools for Indian students — CGPA calculator, attendance tracker, NEET study planner, study planner, marks needed, scholarship checker and more. No signup.">
-  <!-- Open Graph -->
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://webtoolskit.github.io/students/index.html"/>
-<meta property="og:title" content="Free Student Tools — CGPA, Attendance, NEET & More"/>
-<meta property="og:description" content="9 free tools for Indian students — CGPA calculator, attendance tracker, NEET study planner, study planner, marks needed, scholarship checker and more. No signup."/>
-<meta property="og:image" content="https://webtoolskit.github.io/assets/og-default.png"/>
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:url" content="https://webtoolskit.github.io/students/index.html"/>
-<meta name="twitter:title" content="Free Student Tools — CGPA, Attendance, NEET & More"/>
-<meta name="twitter:description" content="9 free tools for Indian students — CGPA calculator, attendance tracker, NEET study planner, study planner, marks needed, scholarship checker and more. No signup."/>
-<meta name="twitter:image" content="https://webtoolskit.github.io/assets/og-default.png"/>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{
-      --bg:#0f1117;--nav:#000000;--footer-bg:#000000;
-      --card:#1a1d27;--card-hover:#1e2130;--input:#222533;
-      --border:#2a2d3a;--white:#ffffff;--grey:#8b8fa8;--light:#c8cad8;
-    }
-    .search-wrap{position:relative;margin-left:8px}
-    .search-btn{background:transparent;border:1px solid var(--border);color:var(--grey);padding:7px 14px;border-radius:8px;cursor:pointer;font-size:.85rem;font-family:'DM Sans',sans-serif;font-weight:600;transition:all .2s;display:flex;align-items:center;gap:6px}
-    .search-btn:hover{color:var(--white);border-color:rgba(255,255,255,.3)}
-    .search-box{display:none;position:absolute;top:calc(100% + 10px);right:0;width:300px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px;z-index:200;box-shadow:0 20px 40px rgba(0,0,0,.5)}
-    .search-box.open{display:block}
-    .search-input{width:100%;background:#0f1117;border:1px solid var(--border);border-radius:10px;padding:10px 14px;color:var(--white);font-size:.9rem;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
-    .search-input:focus{border-color:#f5c518}
-    .search-results{margin-top:8px;max-height:280px;overflow-y:auto}
-    .search-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--light);font-size:.85rem;transition:background .15s}
-    .search-item:hover{background:rgba(255,255,255,.06);color:var(--white)}
-    .search-item-icon{font-size:1rem;width:24px;text-align:center;flex-shrink:0}
-    .search-empty{font-size:.82rem;color:var(--grey);text-align:center;padding:16px 0;font-family:'DM Sans',sans-serif}
-    html{scroll-behavior:smooth}
-    body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;min-height:100vh}
-    nav{display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--nav);backdrop-filter:blur(16px);z-index:100}
-    .logo{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;text-decoration:none;color:var(--white);letter-spacing:.5px;font-style:italic}
-    .nav-links{display:flex;align-items:center;gap:4px}
-    .nav-home{color:var(--grey);text-decoration:none;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:8px;border:1px solid var(--border);transition:all .2s;margin-right:4px;font-family:'DM Sans',sans-serif}
-    .nav-home:hover{color:var(--white);border-color:rgba(255,255,255,.3)}
-    .nav-link{color:var(--grey);text-decoration:none;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:8px;border:1px solid transparent;transition:all .2s;font-family:'DM Sans',sans-serif}
-    .nav-link:hover{color:var(--white);border-color:var(--border)}
-    .nav-link.c-o:hover{color:#ff5500;border-color:rgba(255,85,0,.3)}
-    .nav-link.c-g:hover{color:#00e64d;border-color:rgba(0,230,77,.3)}
-    .nav-link.c-p:hover{color:#6c63ff;border-color:rgba(108,99,255,.3)}
-    .nav-link.c-y:hover{color:#f5c518;border-color:rgba(245,197,24,.3)}
-    .nav-link.c-r:hover{color:#c50337;border-color:rgba(197,3,55,.3)}
-    .hero{text-align:center;padding:90px 20px 70px;position:relative;overflow:hidden}
-    .hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid;color:inherit;font-size:.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 18px;border-radius:100px;margin-bottom:28px;font-family:'DM Mono',monospace}
-    .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:700;line-height:1;letter-spacing:-2px;margin-bottom:18px;font-style:italic;color:var(--white)}
-    .hero p{font-size:1rem;color:var(--grey);max-width:500px;margin:0 auto 44px;line-height:1.7;font-family:'DM Sans',sans-serif}
-    .hero-stats{display:flex;justify-content:center;gap:0;margin-bottom:0;border:1px solid var(--border);border-radius:14px;overflow:hidden;max-width:420px;margin:0 auto;background:var(--card)}
-    .stat{padding:18px 0;border-right:1px solid var(--border);text-align:center;flex:1}
-    .stat:last-child{border-right:none}
-    .stat-num{font-family:'DM Mono',monospace;font-size:1.8rem;font-weight:500;display:block}
-    .stat-label{font-size:.7rem;color:var(--grey);margin-top:4px;text-transform:uppercase;letter-spacing:1px;font-family:'DM Mono',monospace}
-    .tools-section{max-width:1200px;margin:0 auto;padding:60px 40px 80px}
-    .section-label{font-family:'DM Mono',monospace;font-size:.72rem;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-bottom:24px}
-    .tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
-    .tool-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;text-decoration:none;color:var(--white);transition:all .25s;position:relative;overflow:hidden;display:block}
-    .tool-card:hover{transform:translateY(-3px)}
-    .tool-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:18px}
-    .tool-tag{display:inline-block;font-family:'DM Mono',monospace;font-size:.65rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;border:1px solid;padding:3px 10px;border-radius:100px;margin-bottom:10px}
-    .tool-card h3{font-family:'Outfit',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:8px;letter-spacing:-.2px;color:var(--white)}
-    .tool-card p{font-size:.86rem;color:var(--grey);line-height:1.65;margin-bottom:20px;font-family:'DM Sans',sans-serif}
-    .tool-cta{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;font-family:'DM Sans',sans-serif}
-    .tool-cta svg{transition:transform .2s}
-    .tool-card:hover .tool-cta svg{transform:translateX(4px)}
-    /* NEET card special highlight */
-    .tool-card.neet-card{border-color:rgba(245,197,24,.3);background:linear-gradient(135deg,#1a1d27 0%,#1e1a0f 100%)}
-    .tool-card.neet-card:hover{border-color:rgba(245,197,24,.6);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 1px rgba(245,197,24,.15)}
-    .new-badge{display:inline-block;background:rgba(245,197,24,.15);color:#f5c518;border:1px solid rgba(245,197,24,.3);font-family:'DM Mono',monospace;font-size:.6rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-left:8px;vertical-align:middle}
-    .site-footer{border-top:1px solid var(--border);padding:56px 48px 28px;background:var(--footer-bg)}
-    .site-footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto 40px}
-    .sf-logo{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;font-style:italic;color:var(--white);margin-bottom:10px;display:block;text-decoration:none}
-    .sf-brand p{font-size:.83rem;color:var(--grey);line-height:1.7;max-width:240px;margin-top:8px;font-family:'DM Sans',sans-serif}
-    .sf-col h4{font-family:'Outfit',sans-serif;font-size:.75rem;font-weight:700;color:var(--white);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:14px}
-    .sf-col a{display:block;color:var(--grey);text-decoration:none;font-size:.83rem;margin-bottom:9px;transition:color .2s;font-family:'DM Sans',sans-serif}
-    .sf-col a:hover{color:var(--white)}
-    .sf-col a.c-o:hover{color:#ff5500}.sf-col a.c-g:hover{color:#00e64d}
-    .sf-col a.c-p:hover{color:#6c63ff}.sf-col a.c-y:hover{color:#f5c518}
-    .sf-col a.c-r:hover{color:#c50337}
-    .sf-bottom{max-width:1200px;margin:0 auto;border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--grey);font-family:'DM Sans',sans-serif}
-    .sf-bottom a{color:var(--grey);text-decoration:none;margin-left:18px;transition:color .2s}
-    .sf-bottom a:hover{color:var(--white)}
-    @media(max-width:900px){.site-footer-grid{grid-template-columns:1fr 1fr;gap:28px}.site-footer{padding:40px 20px 24px}.sf-bottom{flex-direction:column;gap:10px;text-align:center}}
-    @media(max-width:768px){nav{padding:14px 20px}.nav-links{gap:0}.nav-link{padding:6px 8px;font-size:.78rem}.nav-home{padding:6px 10px;font-size:.78rem}.hero{padding:56px 20px 44px}.tools-section{padding:40px 16px 60px}}
-    .logo-accent{background:linear-gradient(90deg,#f5c518,#e6b800);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .hero::before{content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(245,197,24,0.12) 0%,transparent 70%);pointer-events:none}
-    .hero-badge{background:rgba(245,197,24,0.1);border-color:rgba(245,197,24,0.3);color:#f5c518}
-    .stat-num{color:#f5c518}
-    .section-label{color:#f5c518}
-    .tool-icon{background:linear-gradient(135deg,#f5c518,#e6b800);box-shadow:0 6px 18px rgba(245,197,24,0.35)}
-    .tool-tag{color:#f5c518;background:rgba(245,197,24,0.1);border-color:rgba(245,197,24,0.2)}
-    .tool-cta{color:#f5c518}
-    .tool-card:hover{border-color:rgba(245,197,24,0.4);box-shadow:0 18px 40px rgba(0,0,0,0.5),0 0 0 1px rgba(245,197,24,0.1)}
-      @media(max-width:768px){nav{flex-wrap:wrap;gap:10px;position:relative}.nav-links{flex-wrap:wrap;row-gap:4px}}
-    .nav-link.c-b:hover{color:#2dd4bf;border-color:rgba(45,212,191,.3)}.sf-col a.c-b:hover,.footer-col a.c-b:hover{color:#2dd4bf}
-  </style>
-  <!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1359980555679976');
-fbq('track', 'PageView');
-</script>
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel -->
+<link rel="canonical" href="https://webtoolskit.github.io/students/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WebToolsKit">
+<meta property="og:url" content="https://webtoolskit.github.io/students/">
+<meta property="og:title" content="Free Student Tools — CGPA, Attendance, NEET &amp; More | WebToolsKit">
+<meta property="og:description" content="9 free tools for Indian students — CGPA calculator, attendance tracker, NEET study planner, study planner, marks needed, scholarship checker and more. No signup.">
+<meta property="og:image" content="https://webtoolskit.github.io/assets/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Student Tools — CGPA, Attendance, NEET &amp; More | WebToolsKit">
+<meta name="twitter:description" content="9 free tools for Indian students — CGPA calculator, attendance tracker, NEET study planner, study planner, marks needed, scholarship checker and more. No signup.">
+<meta name="twitter:image" content="https://webtoolskit.github.io/assets/og-default.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YRK4J620DC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YRK4J620DC');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5101151033081308" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free Student Tools — CGPA, Attendance, NEET & More | WebToolsKit", "url": "https://webtoolskit.github.io/students/", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://webtoolskit.github.io/students/neet-study-planner.html", "name": "NEET Study Planner 2026"}, {"@type": "ListItem", "position": 2, "url": "https://webtoolskit.github.io/students/cgpa-calculator.html", "name": "CGPA Calculator"}, {"@type": "ListItem", "position": 3, "url": "https://webtoolskit.github.io/students/percentage-grade.html", "name": "Percentage & Grade Calculator"}, {"@type": "ListItem", "position": 4, "url": "https://webtoolskit.github.io/students/study-planner.html", "name": "Study Planner"}, {"@type": "ListItem", "position": 5, "url": "https://webtoolskit.github.io/students/attendance-calculator.html", "name": "Attendance Calculator"}, {"@type": "ListItem", "position": 6, "url": "https://webtoolskit.github.io/students/marks-needed.html", "name": "Marks Needed Calculator"}, {"@type": "ListItem", "position": 7, "url": "https://webtoolskit.github.io/students/scholarship-checker.html", "name": "Scholarship Eligibility Checker"}, {"@type": "ListItem", "position": 8, "url": "https://webtoolskit.github.io/students/student-loan.html", "name": "Student Loan Calculator"}, {"@type": "ListItem", "position": 9, "url": "https://webtoolskit.github.io/students/career-aptitude.html", "name": "Career Aptitude Quiz"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://webtoolskit.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Students", "item": "https://webtoolskit.github.io/students/"}]}</script>
+<!-- wtk:head -->
+<meta name="theme-color" content="#0A0B10">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261214">
+<!-- /wtk:head -->
 </head>
-<body>
-
-<nav>
-  <a href="../index.html" class="logo">Web<span style="background:linear-gradient(90deg,#ff5500,#c50337);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Tools</span>Kit</a>
-  <div class="nav-links">
-    <a href="../index.html" class="nav-home">🏠 Home</a>
-    <a href="../finance/index.html" class="nav-link c-o">💰 Finance</a>
-    <a href="../health/index.html" class="nav-link c-g">🌿 Health</a>
-    <a href="../freelance/index.html" class="nav-link c-p">💼 Freelance</a>
-    <a href="../utility/index.html" class="nav-link c-r">⚡ Utility</a>
-    <a href="../blog/index.html" class="nav-link c-b">📝 Blog</a>
-  </div>
-  <div class="search-wrap">
-    <button class="search-btn" onclick="toggleSearch()">🔍 Search</button>
-    <div class="search-box" id="searchBox">
-      <input type="text" class="search-input" id="searchInput" placeholder="Search tools..." oninput="runSearch()"/>
-      <div class="search-results" id="searchResults"></div>
-    </div>
-  </div>
-</nav>
-
-<section class="hero">
-  <div class="hero-badge">🎓 Student Tools</div>
-  <h1>Study <em class="logo-accent">Smarter</em>,<br/>Score Higher</h1>
-  <p>9 free tools for Indian students — CGPA, attendance, NEET study planner, marks needed and more. No signup, no cost.</p>
-  <div class="hero-stats">
-    <div class="stat"><span class="stat-num">9</span><span class="stat-label">Student Tools</span></div>
-    <div class="stat"><span class="stat-num">0₹</span><span class="stat-label">Cost</span></div>
-    <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Uses</span></div>
-  </div>
+<body data-cat="students">
+<!-- wtk:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="wtk-header"><div class="wtk-header-inner"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><nav class="wtk-nav" id="wtk-nav" aria-label="Main"><a href="/finance/" data-cat="finance">Finance</a><a href="/health/" data-cat="health">Health</a><a href="/freelance/" data-cat="freelance">Freelance</a><a href="/students/" data-cat="students" aria-current="page">Students</a><a href="/utility/" data-cat="utility">Utility</a><a href="/blog/" data-cat="blog">Guides</a></nav><div class="wtk-actions"><button class="wtk-search-btn" type="button" data-open-search aria-label="Search tools"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search tools</span><span class="wtk-kbd" data-kbd-mod>Ctrl K</span></button><button class="wtk-menu-btn" type="button" aria-controls="wtk-nav" aria-expanded="false" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
+<!-- /wtk:header -->
+<main id="main">
+<section class="cat-hero">
+  <div class="wtk-eyebrow">🎓 Students · 9 free tools</div>
+  <h1>Study smarter and stay ahead of <span class="acc">every semester</span></h1>
+  <p>Attendance, CGPA, percentage, marks needed, NEET and exam planners, scholarships and student loans.</p>
+  <nav class="chips" aria-label="Categories"><a href="/finance/">💰 Finance</a><a href="/health/">🌿 Health</a><a href="/freelance/">💼 Freelance</a><a href="/students/" aria-current="page">🎓 Students</a><a href="/utility/">⚡ Utility</a></nav>
 </section>
-
-<section class="tools-section">
-  <div class="section-label">// All Tools</div>
-  <div class="tools-grid">
-
-    <!-- NEET Study Planner — NEW, shown first for SEO -->
-    <a href="neet-study-planner.html" class="tool-card neet-card">
-      <div class="tool-icon">🩺</div>
-      <div class="tool-tag">NEET <span class="new-badge">NEW</span></div>
-      <h3>NEET Study Planner 2026</h3>
-      <p>Personalized NEET study schedule based on your weak subjects in Physics, Chemistry and Biology. Days countdown, chapter-wise planning and mock test slots included.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="cgpa-calculator.html" class="tool-card">
-      <div class="tool-icon">🎓</div>
-      <div class="tool-tag">Grades</div>
-      <h3>CGPA Calculator</h3>
-      <p>Calculate your CGPA from semester grades and credit hours instantly.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="percentage-grade.html" class="tool-card">
-      <div class="tool-icon">📊</div>
-      <div class="tool-tag">Grades</div>
-      <h3>Percentage & Grade Calculator</h3>
-      <p>Convert marks to percentage and find your grade with ease.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="study-planner.html" class="tool-card">
-      <div class="tool-icon">📅</div>
-      <div class="tool-tag">Planning</div>
-      <h3>Study Planner</h3>
-      <p>Build a smart study schedule for NEET, JEE, UPSC or any exam based on your weak subjects and exam date.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="attendance-calculator.html" class="tool-card">
-      <div class="tool-icon">✅</div>
-      <div class="tool-tag">Attendance</div>
-      <h3>Attendance Calculator</h3>
-      <p>Check if you meet the 75% attendance requirement and how many classes you can skip.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="marks-needed.html" class="tool-card">
-      <div class="tool-icon">🎯</div>
-      <div class="tool-tag">Grades</div>
-      <h3>Marks Needed Calculator</h3>
-      <p>Find out exactly how many marks you need in finals to pass or get a distinction.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="scholarship-checker.html" class="tool-card">
-      <div class="tool-icon">🏆</div>
-      <div class="tool-tag">Finance</div>
-      <h3>Scholarship Eligibility Checker</h3>
-      <p>Check if your grades and profile meet common scholarship eligibility criteria.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="student-loan.html" class="tool-card">
-      <div class="tool-icon">💳</div>
-      <div class="tool-tag">Finance</div>
-      <h3>Student Loan Calculator</h3>
-      <p>Calculate your student loan EMI and plan your repayment schedule.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="career-aptitude.html" class="tool-card">
-      <div class="tool-icon">🧭</div>
-      <div class="tool-tag">Career</div>
-      <h3>Career Aptitude Quiz</h3>
-      <p>Discover which career paths suit your skills, interests, and strengths.</p>
-      <div class="tool-cta">Use Tool <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-  </div>
+<section class="hub-section" style="padding-top:12px" aria-label="Students tools">
+  <div class="tool-grid"><a class="t-card" data-cat="students" href="/students/neet-study-planner.html"><div class="t-top"><span class="t-ico" aria-hidden="true">🩺</span><span class="t-tag">NEET</span></div><h3>NEET Study Planner 2026<span class="t-new">NEW</span></h3><p>Personalized NEET study schedule based on your weak subjects in Physics, Chemistry and Biology. Days countdown, chapter-wise planning and mock test slots included.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/cgpa-calculator.html"><div class="t-top"><span class="t-ico" aria-hidden="true">🎓</span><span class="t-tag">Grades</span></div><h3>CGPA Calculator</h3><p>Calculate your CGPA from semester grades and credit hours instantly.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/percentage-grade.html"><div class="t-top"><span class="t-ico" aria-hidden="true">📊</span><span class="t-tag">Grades</span></div><h3>Percentage &amp; Grade Calculator</h3><p>Convert marks to percentage and find your grade with ease.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/study-planner.html"><div class="t-top"><span class="t-ico" aria-hidden="true">📅</span><span class="t-tag">Planning</span></div><h3>Study Planner</h3><p>Build a smart study schedule for NEET, JEE, UPSC or any exam based on your weak subjects and exam date.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/attendance-calculator.html"><div class="t-top"><span class="t-ico" aria-hidden="true">✅</span><span class="t-tag">Attendance</span></div><h3>Attendance Calculator</h3><p>Check if you meet the 75% attendance requirement and how many classes you can skip.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/marks-needed.html"><div class="t-top"><span class="t-ico" aria-hidden="true">🎯</span><span class="t-tag">Grades</span></div><h3>Marks Needed Calculator</h3><p>Find out exactly how many marks you need in finals to pass or get a distinction.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/scholarship-checker.html"><div class="t-top"><span class="t-ico" aria-hidden="true">🏆</span><span class="t-tag">Finance</span></div><h3>Scholarship Eligibility Checker</h3><p>Check if your grades and profile meet common scholarship eligibility criteria.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/student-loan.html"><div class="t-top"><span class="t-ico" aria-hidden="true">💳</span><span class="t-tag">Finance</span></div><h3>Student Loan Calculator</h3><p>Calculate your student loan EMI and plan your repayment schedule.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/career-aptitude.html"><div class="t-top"><span class="t-ico" aria-hidden="true">🧭</span><span class="t-tag">Career</span></div><h3>Career Aptitude Quiz</h3><p>Discover which career paths suit your skills, interests, and strengths.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
 </section>
-
-<section class="tools-section" style="padding-top:0">
-  <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:32px;max-width:900px;margin:0 auto;font-family:'DM Sans',sans-serif;color:var(--light);line-height:1.8;font-size:.95rem">
-    <h2 style="font-family:'Outfit',sans-serif;color:var(--white);font-size:1.4rem;margin-bottom:14px">Free tools built for Indian students</h2>
-    <p style="margin-bottom:12px">These calculators answer the questions students ask every semester. Check whether you're safe under the 75% rule with the <a href="attendance-calculator.html" style="color:var(--yellow)">Attendance Calculator</a>, work out your <a href="cgpa-calculator.html" style="color:var(--yellow)">CGPA and convert it to percentage</a>, or find how many <a href="marks-needed.html" style="color:var(--yellow)">marks you need in the final exam</a> to pass or get a distinction.</p>
-    <p style="margin-bottom:12px">Preparing for an entrance exam? The <a href="neet-study-planner.html" style="color:var(--yellow)">NEET Study Planner</a> and the general <a href="study-planner.html" style="color:var(--yellow)">Study Planner</a> for JEE, boards and semester exams build a timetable around your weak subjects. Planning the next step? Try the <a href="career-aptitude.html" style="color:var(--yellow)">Career Aptitude Quiz</a>, check your <a href="scholarship-checker.html" style="color:var(--yellow)">scholarship eligibility</a>, and estimate repayments with the <a href="student-loan.html" style="color:var(--yellow)">Education Loan EMI Calculator</a>.</p>
-    <p>Every tool runs in your browser — no signup, no data stored, and completely free.</p>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="site-footer-grid">
-    <div class="sf-brand">
-      <a href="../index.html" class="sf-logo">Web<span style="background:linear-gradient(90deg,#ff5500,#c50337);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Tools</span>Kit</a>
-      <p>Free online tools for everyone. No signup, no cost. Part of the WebToolsKit network.</p>
-    </div>
-    <div class="sf-col">
-      <h4>All Tools</h4>
-      <a href="../finance/index.html" class="c-o">💰 Finance</a>
-      <a href="../health/index.html" class="c-g">🌿 Health</a>
-      <a href="../freelance/index.html" class="c-p">💼 Freelance</a>
-      <a href="../students/index.html" class="c-y">🎓 Students</a>
-      <a href="../utility/index.html" class="c-r">⚡ Utility</a>
-      <a href="../blog/index.html" class="c-b">📝 Blog</a>
-    </div>
-    <div class="sf-col">
-      <h4>Legal</h4>
-      <a href="../legal/privacy-policy.html">Privacy Policy</a>
-      <a href="../legal/disclaimer.html">Disclaimer</a>
-      <a href="../legal/terms-conditions.html">Terms &amp; Conditions</a>
-      <a href="../legal/contact.html">Contact Us</a>
-      <a href="../legal/copyright.html">Copyright</a>
-      <a href="../legal/affiliate-disclosure.html">Affiliate Disclosure</a>
-    </div>
-    <div class="sf-col">
-      <h4>Quick Links</h4>
-      <a href="../index.html">🏠 Home</a>
-      <a href="../about.html">About Us</a>
-      <a href="../legal/contact.html">Contact</a>
-      <a href="../legal/privacy-policy.html">Privacy</a>
-    </div>
-  </div>
-  <div class="sf-bottom">
-    <span>© 2026 WebToolsKit. All rights reserved.</span>
-    <div>
-      <a href="../legal/privacy-policy.html">Privacy</a>
-      <a href="../legal/terms-conditions.html">Terms</a>
-      <a href="../legal/contact.html">Contact</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-var tools=[
-  {name:'Guide: The 75% Attendance Rule',icon:'📝',url:'../blog/75-percent-attendance-rule.html',tags:'attendance 75 rule guide blog condonation shortage'},
-  {name:'Attendance Calculator',icon:'✅',url:'attendance-calculator.html',tags:'attendance viit vit sppu bunk ecap'},
-  {name:'NEET Study Planner',icon:'🧪',url:'neet-study-planner.html',tags:'neet study planner schedule'},
-  {name:'Student Loan Calculator',icon:'🏦',url:'student-loan.html',tags:'student loan emi sbi hdfc credila'},
-  {name:'Scholarship Checker',icon:'🏅',url:'scholarship-checker.html',tags:'scholarship eligibility bk merit'},
-  {name:'Percentage & Grade',icon:'📊',url:'percentage-grade.html',tags:'percentage grade marks cbse'},
-  {name:'Career Aptitude Quiz',icon:'🎯',url:'career-aptitude.html',tags:'career aptitude quiz path test'},
-  {name:'CGPA Calculator',icon:'🎓',url:'cgpa-calculator.html',tags:'cgpa gpa semester'},
-  {name:'Marks Needed',icon:'📝',url:'marks-needed.html',tags:'marks needed pass exam'},
-  {name:'Study Planner',icon:'📅',url:'study-planner.html',tags:'study planner schedule timetable'},
-  {name:'BMI Calculator',icon:'⚖️',url:'../health/bmi-calculator.html',tags:'bmi weight height'},
-  {name:'EMI Calculator',icon:'💰',url:'../finance/emi-calculator.html',tags:'emi loan'},
-  {name:'Word Counter',icon:'📝',url:'../utility/word-counter.html',tags:'word count characters'},
-  {name:'Password Checker',icon:'🔒',url:'../utility/password-checker.html',tags:'password strength'},
-  {name:'QR Generator',icon:'📱',url:'../utility/qr-generator.html',tags:'qr code generator'},
-];
-function toggleSearch(){var box=document.getElementById('searchBox');box.classList.toggle('open');if(box.classList.contains('open')){document.getElementById('searchInput').focus();runSearch();}}
-document.addEventListener('click',function(e){var wrap=document.querySelector('.search-wrap');if(wrap&&!wrap.contains(e.target))document.getElementById('searchBox').classList.remove('open');});
-function runSearch(){var q=document.getElementById('searchInput').value.toLowerCase();var res=document.getElementById('searchResults');if(!q){res.innerHTML='<div class="search-empty">Type to search tools...</div>';return;}var matches=tools.filter(function(t){return t.name.toLowerCase().includes(q)||t.tags.includes(q);});if(!matches.length){res.innerHTML='<div class="search-empty">No tools found</div>';return;}res.innerHTML=matches.slice(0,8).map(function(t){return '<a href="'+t.url+'" class="search-item"><span class="search-item-icon">'+t.icon+'</span>'+t.name+'</a>';}).join('');}
-</script>
+<section class="prose-card hub-section" style="padding-top:24px"><div><h2>Free tools built for Indian students</h2>
+    <p>These calculators answer the questions students ask every semester. Check whether you're safe under the 75% rule with the <a href="/students/attendance-calculator.html">Attendance Calculator</a>, work out your <a href="/students/cgpa-calculator.html">CGPA and convert it to percentage</a>, or find how many <a href="/students/marks-needed.html">marks you need in the final exam</a> to pass or get a distinction.</p>
+    <p>Preparing for an entrance exam? The <a href="/students/neet-study-planner.html">NEET Study Planner</a> and the general <a href="/students/study-planner.html">Study Planner</a> for JEE, boards and semester exams build a timetable around your weak subjects. Planning the next step? Try the <a href="/students/career-aptitude.html">Career Aptitude Quiz</a>, check your <a href="/students/scholarship-checker.html">scholarship eligibility</a>, and estimate repayments with the <a href="/students/student-loan.html">Education Loan EMI Calculator</a>.</p>
+    <p>Every tool runs in your browser — no signup, no data stored, and completely free.</p></div></section>
+</main>
+<!-- wtk:footer -->
+<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p>50 free calculators and tools for money, health, work and study. No sign-up, nothing to install, and your inputs stay in your browser.</p></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator.html">EMI Calculator</a></li><li><a href="/finance/sip-calculator.html">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator.html">BMI Calculator</a></li><li><a href="/freelance/invoice-generator.html">Invoice Generator</a></li><li><a href="/students/cgpa-calculator.html">CGPA Calculator</a></li><li><a href="/students/attendance-calculator.html">Attendance Calculator</a></li><li><a href="/utility/word-counter.html">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator.html">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about.html">About</a></li><li><a href="/legal/contact.html">Contact</a></li><li><a href="/legal/privacy-policy.html">Privacy policy</a></li><li><a href="/legal/terms-conditions.html">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer.html">Disclaimer</a></li><li><a href="/legal/copyright.html">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>
+<script src="/assets/js/site.js?v=20261214" defer></script>
+<!-- /wtk:footer -->
 </body>
 </html>

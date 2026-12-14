@@ -1,0 +1,469 @@
+{
+ "categories": [
+  {
+   "id": "finance",
+   "name": "Finance",
+   "icon": "💰",
+   "title": "Money calculators that make decisions clearer",
+   "lede": "EMI, SIP, salary hikes, rent vs buy and everyday budgets. Free money calculators built around Indian households.",
+   "blurb": "EMI, SIP, salary hikes, rent vs buy and household budgets."
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "icon": "🌿",
+   "title": "Understand your body with simple, honest numbers",
+   "lede": "BMI with Indian cut-offs, TDEE, body fat, water, sleep and pregnancy dates. Science-backed estimates, not medical advice.",
+   "blurb": "BMI, TDEE, body fat, sleep cycles, water and pregnancy dates."
+  },
+  {
+   "id": "freelance",
+   "name": "Freelance",
+   "icon": "💼",
+   "title": "Price your work and know what you are worth",
+   "lede": "Rate, profit and client-value calculators, a GST-ready invoice generator and career tools for working professionals.",
+   "blurb": "Rates, invoices, project profit, appraisals and notice periods."
+  },
+  {
+   "id": "students",
+   "name": "Students",
+   "icon": "🎓",
+   "title": "Study smarter and stay ahead of every semester",
+   "lede": "Attendance, CGPA, percentage, marks needed, NEET and exam planners, scholarships and student loans.",
+   "blurb": "Attendance, CGPA, marks needed, NEET and study planners."
+  },
+  {
+   "id": "utility",
+   "name": "Utility",
+   "icon": "⚡",
+   "title": "Everyday tools for writing, work and life",
+   "lede": "Word counter, readability, QR codes, passwords, units, time zones and more. Fast, private and free.",
+   "blurb": "Word counter, QR codes, passwords, units and time zones."
+  }
+ ],
+ "tools": [
+  {
+   "cat": "finance",
+   "slug": "emi-calculator",
+   "name": "EMI Calculator",
+   "icon": "💸",
+   "tag": "Loan",
+   "desc": "Calculate your monthly EMI for home, car, or personal loans instantly.",
+   "popular": true
+  },
+  {
+   "cat": "finance",
+   "slug": "sip-calculator",
+   "name": "SIP Returns Calculator",
+   "icon": "📈",
+   "tag": "Investment",
+   "desc": "Find out how much your monthly SIP investment will grow over time.",
+   "popular": true
+  },
+  {
+   "cat": "finance",
+   "slug": "currency-converter",
+   "name": "Currency Converter",
+   "icon": "💱",
+   "tag": "Currency",
+   "desc": "Convert between major world currencies using live reference rates."
+  },
+  {
+   "cat": "finance",
+   "slug": "salary-hike",
+   "name": "Salary Hike Calculator",
+   "icon": "💼",
+   "tag": "Salary",
+   "desc": "Calculate your new salary after any percentage hike or appraisal."
+  },
+  {
+   "cat": "finance",
+   "slug": "tip-calculator",
+   "name": "Tip Calculator",
+   "icon": "🍽️",
+   "tag": "Everyday",
+   "desc": "Split bills and calculate tips fairly for any group size."
+  },
+  {
+   "cat": "finance",
+   "slug": "rent-vs-buy",
+   "name": "Rent vs Buy Calculator",
+   "icon": "🏠",
+   "tag": "Property",
+   "desc": "Should you rent or buy a home? Find out with this smart calculator."
+  },
+  {
+   "cat": "finance",
+   "slug": "subscription-trap",
+   "name": "Subscription Trap Calculator",
+   "icon": "📱",
+   "tag": "Savings",
+   "desc": "Find out how much your subscriptions are really costing you yearly."
+  },
+  {
+   "cat": "finance",
+   "slug": "grocery-budget",
+   "name": "Grocery Budget Planner",
+   "icon": "🛒",
+   "tag": "Budget",
+   "desc": "Plan your monthly grocery budget smartly and track overspending."
+  },
+  {
+   "cat": "finance",
+   "slug": "fuel-cost",
+   "name": "Fuel Cost Calculator",
+   "icon": "⛽",
+   "tag": "Transport",
+   "desc": "Calculate fuel costs for any trip based on distance and mileage."
+  },
+  {
+   "cat": "finance",
+   "slug": "education-planner",
+   "name": "Education Loan Planner",
+   "icon": "🎓",
+   "tag": "Loan",
+   "desc": "Plan your education loan EMI and total repayment amount."
+  },
+  {
+   "cat": "finance",
+   "slug": "wedding-budget",
+   "name": "Wedding Budget Calculator",
+   "icon": "💍",
+   "tag": "Budget",
+   "desc": "Plan your dream wedding without breaking the bank."
+  },
+  {
+   "cat": "health",
+   "slug": "bmi-calculator",
+   "name": "BMI Calculator",
+   "icon": "⚖️",
+   "tag": "Body",
+   "desc": "Calculate your Body Mass Index and find out if you are in a healthy weight range.",
+   "popular": true
+  },
+  {
+   "cat": "health",
+   "slug": "water-intake",
+   "name": "Water Intake Calculator",
+   "icon": "💧",
+   "tag": "Hydration",
+   "desc": "Find out exactly how much water you should drink daily based on your weight and activity."
+  },
+  {
+   "cat": "health",
+   "slug": "sleep-cycle",
+   "name": "Sleep Cycle Calculator",
+   "icon": "😴",
+   "tag": "Sleep",
+   "desc": "Calculate the best times to wake up based on your sleep cycles for maximum energy."
+  },
+  {
+   "cat": "health",
+   "slug": "calorie-burn",
+   "name": "Calorie Burn Calculator",
+   "icon": "🔥",
+   "tag": "Fitness",
+   "desc": "Find out how many calories you burn during any physical activity or exercise."
+  },
+  {
+   "cat": "health",
+   "slug": "ideal-weight",
+   "name": "Ideal Weight Calculator",
+   "icon": "📏",
+   "tag": "Body",
+   "desc": "Calculate your ideal body weight based on height, age, and gender."
+  },
+  {
+   "cat": "health",
+   "slug": "body-fat",
+   "name": "Body Fat Calculator",
+   "icon": "📊",
+   "tag": "Body",
+   "desc": "Estimate your body fat percentage using simple body measurements."
+  },
+  {
+   "cat": "health",
+   "slug": "tdee-calculator",
+   "name": "TDEE Calculator",
+   "icon": "⚡",
+   "tag": "Nutrition",
+   "desc": "Calculate your Total Daily Energy Expenditure to plan your diet precisely."
+  },
+  {
+   "cat": "health",
+   "slug": "pregnancy-due-date",
+   "name": "Pregnancy Due Date Calculator",
+   "icon": "🤰",
+   "tag": "Pregnancy",
+   "desc": "Calculate your estimated due date and track your pregnancy week by week."
+  },
+  {
+   "cat": "freelance",
+   "slug": "freelance-rate",
+   "name": "Freelance Rate Calculator",
+   "icon": "💰",
+   "tag": "Pricing",
+   "desc": "Calculate your ideal hourly or project rate based on your income goals and expenses."
+  },
+  {
+   "cat": "freelance",
+   "slug": "notice-period",
+   "name": "Notice Period Calculator",
+   "icon": "📅",
+   "tag": "Career",
+   "desc": "Calculate your last working day based on your notice period and resignation date."
+  },
+  {
+   "cat": "freelance",
+   "slug": "side-hustle",
+   "name": "Side Hustle Income Calculator",
+   "icon": "💡",
+   "tag": "Income",
+   "desc": "Estimate how much your side hustle can earn monthly and annually."
+  },
+  {
+   "cat": "freelance",
+   "slug": "invoice-generator",
+   "name": "Invoice Generator",
+   "icon": "🧾",
+   "tag": "Billing",
+   "desc": "Create professional invoices for your freelance projects instantly.",
+   "popular": true
+  },
+  {
+   "cat": "freelance",
+   "slug": "project-profit",
+   "name": "Project Profit Calculator",
+   "icon": "📊",
+   "tag": "Profit",
+   "desc": "Calculate the actual profit from any freelance project after expenses."
+  },
+  {
+   "cat": "freelance",
+   "slug": "client-worth",
+   "name": "Client Worth Calculator",
+   "icon": "🤝",
+   "tag": "Clients",
+   "desc": "Find out the lifetime value of a client to help you prioritise your best ones."
+  },
+  {
+   "cat": "freelance",
+   "slug": "wfh-cost",
+   "name": "WFH Cost Calculator",
+   "icon": "🏠",
+   "tag": "Expenses",
+   "desc": "Calculate how much working from home is actually costing you per month."
+  },
+  {
+   "cat": "freelance",
+   "slug": "appraisal-simulator",
+   "name": "Appraisal Simulator",
+   "icon": "🎯",
+   "tag": "Salary",
+   "desc": "Simulate your salary appraisal and calculate your new take-home pay."
+  },
+  {
+   "cat": "students",
+   "slug": "neet-study-planner",
+   "name": "NEET Study Planner 2026",
+   "icon": "🩺",
+   "tag": "NEET",
+   "desc": "Personalized NEET study schedule based on your weak subjects in Physics, Chemistry and Biology. Days countdown, chapter-wise planning and mock test slots included.",
+   "new": true
+  },
+  {
+   "cat": "students",
+   "slug": "cgpa-calculator",
+   "name": "CGPA Calculator",
+   "icon": "🎓",
+   "tag": "Grades",
+   "desc": "Calculate your CGPA from semester grades and credit hours instantly.",
+   "popular": true
+  },
+  {
+   "cat": "students",
+   "slug": "percentage-grade",
+   "name": "Percentage & Grade Calculator",
+   "icon": "📊",
+   "tag": "Grades",
+   "desc": "Convert marks to percentage and find your grade with ease."
+  },
+  {
+   "cat": "students",
+   "slug": "study-planner",
+   "name": "Study Planner",
+   "icon": "📅",
+   "tag": "Planning",
+   "desc": "Build a smart study schedule for NEET, JEE, UPSC or any exam based on your weak subjects and exam date."
+  },
+  {
+   "cat": "students",
+   "slug": "attendance-calculator",
+   "name": "Attendance Calculator",
+   "icon": "✅",
+   "tag": "Attendance",
+   "desc": "Check if you meet the 75% attendance requirement and how many classes you can skip.",
+   "popular": true
+  },
+  {
+   "cat": "students",
+   "slug": "marks-needed",
+   "name": "Marks Needed Calculator",
+   "icon": "🎯",
+   "tag": "Grades",
+   "desc": "Find out exactly how many marks you need in finals to pass or get a distinction."
+  },
+  {
+   "cat": "students",
+   "slug": "scholarship-checker",
+   "name": "Scholarship Eligibility Checker",
+   "icon": "🏆",
+   "tag": "Finance",
+   "desc": "Check if your grades and profile meet common scholarship eligibility criteria."
+  },
+  {
+   "cat": "students",
+   "slug": "student-loan",
+   "name": "Student Loan Calculator",
+   "icon": "💳",
+   "tag": "Finance",
+   "desc": "Calculate your student loan EMI and plan your repayment schedule."
+  },
+  {
+   "cat": "students",
+   "slug": "career-aptitude",
+   "name": "Career Aptitude Quiz",
+   "icon": "🧭",
+   "tag": "Career",
+   "desc": "Discover which career paths suit your skills, interests, and strengths."
+  },
+  {
+   "cat": "utility",
+   "slug": "meeting-cost",
+   "name": "Meeting Cost Calculator",
+   "icon": "💸",
+   "tag": "Productivity",
+   "desc": "Find out how much that meeting is actually costing your company in real time."
+  },
+  {
+   "cat": "utility",
+   "slug": "pomodoro-timer",
+   "name": "Pomodoro Timer",
+   "icon": "🍅",
+   "tag": "Productivity",
+   "desc": "Stay focused with 25-minute work sprints and built-in break reminders."
+  },
+  {
+   "cat": "utility",
+   "slug": "reading-time",
+   "name": "Reading Time Estimator",
+   "icon": "📖",
+   "tag": "Writing",
+   "desc": "Paste any text and instantly see how long it takes to read at different speeds."
+  },
+  {
+   "cat": "utility",
+   "slug": "word-counter",
+   "name": "Word & Character Counter",
+   "icon": "✍️",
+   "tag": "Writing",
+   "desc": "Count words, characters, sentences, and reading time in real time as you type.",
+   "popular": true
+  },
+  {
+   "cat": "utility",
+   "slug": "plagiarism-checker",
+   "name": "Plagiarism Checker",
+   "icon": "🔍",
+   "tag": "Writing",
+   "desc": "Compare two texts to find similarity, shared phrases, and common words."
+  },
+  {
+   "cat": "utility",
+   "slug": "readability-score",
+   "name": "Readability Score Analyzer",
+   "icon": "📊",
+   "tag": "Writing",
+   "desc": "Get your Flesch-Kincaid readability score and grade level instantly."
+  },
+  {
+   "cat": "utility",
+   "slug": "meta-checker",
+   "name": "Meta Title & Description Checker",
+   "icon": "🔎",
+   "tag": "SEO",
+   "desc": "Check your SEO title and meta description length with a live Google preview."
+  },
+  {
+   "cat": "utility",
+   "slug": "hashtag-generator",
+   "name": "Hashtag Generator",
+   "icon": "#️⃣",
+   "tag": "SEO",
+   "desc": "Generate relevant hashtags for Instagram, LinkedIn, and Twitter instantly."
+  },
+  {
+   "cat": "utility",
+   "slug": "age-calculator",
+   "name": "Age Calculator",
+   "icon": "🎂",
+   "tag": "Everyday",
+   "desc": "Calculate your exact age in years, months, days, hours, and minutes."
+  },
+  {
+   "cat": "utility",
+   "slug": "roman-numeral",
+   "name": "Roman Numeral Converter",
+   "icon": "🏛️",
+   "tag": "Everyday",
+   "desc": "Convert any number to Roman numerals and back instantly."
+  },
+  {
+   "cat": "utility",
+   "slug": "timezone-converter",
+   "name": "Time Zone Converter",
+   "icon": "🌍",
+   "tag": "Everyday",
+   "desc": "Convert time between 20+ world time zones for remote teams and meetings."
+  },
+  {
+   "cat": "utility",
+   "slug": "unit-converter",
+   "name": "Unit Converter",
+   "icon": "📐",
+   "tag": "Everyday",
+   "desc": "Convert length, weight, temperature, volume, speed, and area units."
+  },
+  {
+   "cat": "utility",
+   "slug": "password-checker",
+   "name": "Password Strength Checker",
+   "icon": "🔒",
+   "tag": "Security",
+   "desc": "Check how strong your password is and get tips to make it unbreakable."
+  },
+  {
+   "cat": "utility",
+   "slug": "qr-generator",
+   "name": "QR Code Generator",
+   "icon": "📱",
+   "tag": "Security",
+   "desc": "Generate QR codes for any URL, text, email, or phone number instantly.",
+   "popular": true
+  }
+ ],
+ "guides": [
+  {
+   "slug": "75-percent-attendance-rule",
+   "name": "The 75% attendance rule in Indian colleges",
+   "desc": "How the rule works, who it applies to and how to calculate the classes you can miss.",
+   "icon": "📝"
+  },
+  {
+   "slug": "percentage-grades-and-classes",
+   "name": "Percentage, grades and class in Indian colleges",
+   "desc": "Convert CGPA to percentage and understand distinction, first class and pass marks.",
+   "icon": "📝"
+  }
+ ]
+}

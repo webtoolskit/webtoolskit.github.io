@@ -32,7 +32,7 @@
 <meta name="twitter:image" content="https://webtoolskit.site/assets/og-default.png"/>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--bg:#0F121A;--nav:#000000;--footer-bg:#000000;--card:#131620;--border:#242838;--white:#ffffff;--grey:#9196AD;--light:#CFD2E0;--green:#34D399;--green2:#10B981}
+    :root{--bg:#070D1A;--nav:#000000;--footer-bg:#000000;--card:#0C1527;--border:#1C2A48;--white:#ffffff;--grey:#9AA4B8;--light:#E5E5E5;--green:#5BD49B;--green2:#2FB97A}
     html{scroll-behavior:smooth}
     body{background:var(--bg);color:var(--white);font-family:var(--font-sans);min-height:100vh}
     .tool-hero{padding:60px 48px 40px;max-width:1100px;margin:0 auto}
@@ -49,7 +49,7 @@
     .input-group label{display:block;font-size:.84rem;font-weight:600;color:var(--grey);margin-bottom:7px;font-family:var(--font-sans)}
     .input-wrap{position:relative}
     .input-prefix{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--green);font-weight:600;font-size:.88rem;font-family:var(--font-mono)}
-    input[type=number],select{width:100%;background:#0F121A;border:1px solid var(--border);border-radius:12px;padding:13px 14px 13px 48px;color:var(--white);font-size:.97rem;font-family:var(--font-sans);outline:none;transition:border-color .2s}
+    input[type=number],select{width:100%;background:#070D1A;border:1px solid var(--border);border-radius:12px;padding:13px 14px 13px 48px;color:var(--white);font-size:.97rem;font-family:var(--font-sans);outline:none;transition:border-color .2s}
     input.no-prefix,select.no-prefix{padding-left:14px}
     input:focus,select:focus{border-color:var(--green)}
     select{-webkit-appearance:none}
@@ -239,14 +239,15 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 }
   </script>
 <!-- wtk:head -->
-<meta name="theme-color" content="#0A0B10">
+<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=20261214">
+<link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261214c">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://webtoolskit.site/"}, {"@type": "ListItem", "position": 2, "name": "Health", "item": "https://webtoolskit.site/health/"}, {"@type": "ListItem", "position": 3, "name": "Body Fat Calculator", "item": "https://webtoolskit.site/health/body-fat"}]}</script>
 <!-- /wtk:head -->
 </head>
@@ -259,7 +260,7 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 <div class="tool-hero">
   <div class="tool-breadcrumb"><a href="index.html">🌿 Health</a> → Body Fat Calculator</div>
   <div class="tool-title-row">
-    <div class="tool-icon-big">📊</div>
+    <div class="tool-icon-big" aria-hidden="true"><svg width="28" height="28"><use href="/assets/icons.svg#activity"/></svg></div>
     <h1 class="tool-title">Body Fat Calculator</h1>
   </div>
   <div class="tool-desc">Estimate your body fat percentage using simple body measurements — no equipment needed.</div>
@@ -313,8 +314,8 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 
 </main>
 <!-- wtk:footer -->
-<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p>50 free calculators and tools for money, health, work and study. No sign-up, nothing to install, and your inputs stay in your browser.</p></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>
-<script src="/assets/js/site.js?v=20261214" defer></script>
+<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p><p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p><a class="wtk-footer-mail" href="/legal/contact"><svg class="ic" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg?v=20261214c#mail"/></svg> Write to us</a></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>
+<script src="/assets/js/site.js?v=20261214c" defer></script>
 <!-- /wtk:footer -->
 <script>
 function toggleBF(){

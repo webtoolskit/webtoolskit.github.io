@@ -6,7 +6,8 @@
    "icon": "💰",
    "title": "Money calculators that make decisions clearer",
    "lede": "EMI, SIP, salary hikes, rent vs buy and everyday budgets. Free money calculators built around Indian households.",
-   "blurb": "EMI, SIP, salary hikes, rent vs buy and household budgets."
+   "blurb": "EMI, SIP, salary hikes, rent vs buy and household budgets.",
+   "glyph": "wallet"
   },
   {
    "id": "health",
@@ -14,7 +15,8 @@
    "icon": "🌿",
    "title": "Understand your body with simple, honest numbers",
    "lede": "BMI with Indian cut-offs, TDEE, body fat, water, sleep and pregnancy dates. Science-backed estimates, not medical advice.",
-   "blurb": "BMI, TDEE, body fat, sleep cycles, water and pregnancy dates."
+   "blurb": "BMI, TDEE, body fat, sleep cycles, water and pregnancy dates.",
+   "glyph": "heart-pulse"
   },
   {
    "id": "freelance",
@@ -22,7 +24,8 @@
    "icon": "💼",
    "title": "Price your work and know what you are worth",
    "lede": "Rate, profit and client-value calculators, a GST-ready invoice generator and career tools for working professionals.",
-   "blurb": "Rates, invoices, project profit, appraisals and notice periods."
+   "blurb": "Rates, invoices, project profit, appraisals and notice periods.",
+   "glyph": "briefcase-business"
   },
   {
    "id": "students",
@@ -30,7 +33,8 @@
    "icon": "🎓",
    "title": "Study smarter and stay ahead of every semester",
    "lede": "Attendance, CGPA, percentage, marks needed, NEET and exam planners, scholarships and student loans.",
-   "blurb": "Attendance, CGPA, marks needed, NEET and study planners."
+   "blurb": "Attendance, CGPA, marks needed, NEET and study planners.",
+   "glyph": "graduation-cap"
   },
   {
    "id": "utility",
@@ -38,7 +42,8 @@
    "icon": "⚡",
    "title": "Everyday tools for writing, work and life",
    "lede": "Word counter, readability, QR codes, passwords, units, time zones and more. Fast, private and free.",
-   "blurb": "Word counter, QR codes, passwords, units and time zones."
+   "blurb": "Word counter, QR codes, passwords, units and time zones.",
+   "glyph": "wrench"
   }
  ],
  "tools": [
@@ -49,7 +54,8 @@
    "icon": "💸",
    "tag": "Loan",
    "desc": "Calculate your monthly EMI for home, car, or personal loans instantly.",
-   "popular": true
+   "popular": true,
+   "glyph": "landmark"
   },
   {
    "cat": "finance",
@@ -58,7 +64,8 @@
    "icon": "📈",
    "tag": "Investment",
    "desc": "Find out how much your monthly SIP investment will grow over time.",
-   "popular": true
+   "popular": true,
+   "glyph": "trending-up"
   },
   {
    "cat": "finance",
@@ -66,7 +73,8 @@
    "name": "Currency Converter",
    "icon": "💱",
    "tag": "Currency",
-   "desc": "Convert between major world currencies using live reference rates."
+   "desc": "Convert between major world currencies using live reference rates.",
+   "glyph": "arrow-right-left"
   },
   {
    "cat": "finance",
@@ -74,7 +82,8 @@
    "name": "Salary Hike Calculator",
    "icon": "💼",
    "tag": "Salary",
-   "desc": "Calculate your new salary after any percentage hike or appraisal."
+   "desc": "Calculate your new salary after any percentage hike or appraisal.",
+   "glyph": "badge-indian-rupee"
   },
   {
    "cat": "finance",
@@ -82,7 +91,8 @@
    "name": "Tip Calculator",
    "icon": "🍽️",
    "tag": "Everyday",
-   "desc": "Split bills and calculate tips fairly for any group size."
+   "desc": "Split bills and calculate tips fairly for any group size.",
+   "glyph": "utensils"
   },
   {
    "cat": "finance",
@@ -90,7 +100,8 @@
    "name": "Rent vs Buy Calculator",
    "icon": "🏠",
    "tag": "Property",
-   "desc": "Should you rent or buy a home? Find out with this smart calculator."
+   "desc": "Should you rent or buy a home? Find out with this smart calculator.",
+   "glyph": "house"
   },
   {
    "cat": "finance",
@@ -98,7 +109,8 @@
    "name": "Subscription Trap Calculator",
    "icon": "📱",
    "tag": "Savings",
-   "desc": "Find out how much your subscriptions are really costing you yearly."
+   "desc": "Find out how much your subscriptions are really costing you yearly.",
+   "glyph": "repeat"
   },
   {
    "cat": "finance",
@@ -106,7 +118,8 @@
    "name": "Grocery Budget Planner",
    "icon": "🛒",
    "tag": "Budget",
-   "desc": "Plan your monthly grocery budget smartly and track overspending."
+   "desc": "Plan your monthly grocery budget smartly and track overspending.",
+   "glyph": "shopping-cart"
   },
   {
    "cat": "finance",
@@ -114,7 +127,8 @@
    "name": "Fuel Cost Calculator",
    "icon": "⛽",
    "tag": "Transport",
-   "desc": "Calculate fuel costs for any trip based on distance and mileage."
+   "desc": "Calculate fuel costs for any trip based on distance and mileage.",
+   "glyph": "fuel"
   },
   {
    "cat": "finance",
@@ -122,7 +136,8 @@
    "name": "Education Loan Planner",
    "icon": "🎓",
    "tag": "Loan",
-   "desc": "Plan your education loan EMI and total repayment amount."
+   "desc": "Plan your education loan EMI and total repayment amount.",
+   "glyph": "school"
   },
   {
    "cat": "finance",
@@ -130,7 +145,8 @@
    "name": "Wedding Budget Calculator",
    "icon": "💍",
    "tag": "Budget",
-   "desc": "Plan your dream wedding without breaking the bank."
+   "desc": "Plan your dream wedding without breaking the bank.",
+   "glyph": "gem"
   },
   {
    "cat": "health",
@@ -139,7 +155,8 @@
    "icon": "⚖️",
    "tag": "Body",
    "desc": "Calculate your Body Mass Index and find out if you are in a healthy weight range.",
-   "popular": true
+   "popular": true,
+   "glyph": "scale"
   },
   {
    "cat": "health",
@@ -147,7 +164,8 @@
    "name": "Water Intake Calculator",
    "icon": "💧",
    "tag": "Hydration",
-   "desc": "Find out exactly how much water you should drink daily based on your weight and activity."
+   "desc": "Find out exactly how much water you should drink daily based on your weight and activity.",
+   "glyph": "droplets"
   },
   {
    "cat": "health",
@@ -155,7 +173,8 @@
    "name": "Sleep Cycle Calculator",
    "icon": "😴",
    "tag": "Sleep",
-   "desc": "Calculate the best times to wake up based on your sleep cycles for maximum energy."
+   "desc": "Calculate the best times to wake up based on your sleep cycles for maximum energy.",
+   "glyph": "moon-star"
   },
   {
    "cat": "health",
@@ -163,7 +182,8 @@
    "name": "Calorie Burn Calculator",
    "icon": "🔥",
    "tag": "Fitness",
-   "desc": "Find out how many calories you burn during any physical activity or exercise."
+   "desc": "Find out how many calories you burn during any physical activity or exercise.",
+   "glyph": "flame"
   },
   {
    "cat": "health",
@@ -171,7 +191,8 @@
    "name": "Ideal Weight Calculator",
    "icon": "📏",
    "tag": "Body",
-   "desc": "Calculate your ideal body weight based on height, age, and gender."
+   "desc": "Calculate your ideal body weight based on height, age, and gender.",
+   "glyph": "ruler"
   },
   {
    "cat": "health",
@@ -179,7 +200,8 @@
    "name": "Body Fat Calculator",
    "icon": "📊",
    "tag": "Body",
-   "desc": "Estimate your body fat percentage using simple body measurements."
+   "desc": "Estimate your body fat percentage using simple body measurements.",
+   "glyph": "activity"
   },
   {
    "cat": "health",
@@ -187,7 +209,8 @@
    "name": "TDEE Calculator",
    "icon": "⚡",
    "tag": "Nutrition",
-   "desc": "Calculate your Total Daily Energy Expenditure to plan your diet precisely."
+   "desc": "Calculate your Total Daily Energy Expenditure to plan your diet precisely.",
+   "glyph": "zap"
   },
   {
    "cat": "health",
@@ -195,7 +218,8 @@
    "name": "Pregnancy Due Date Calculator",
    "icon": "🤰",
    "tag": "Pregnancy",
-   "desc": "Calculate your estimated due date and track your pregnancy week by week."
+   "desc": "Calculate your estimated due date and track your pregnancy week by week.",
+   "glyph": "baby"
   },
   {
    "cat": "freelance",
@@ -203,7 +227,8 @@
    "name": "Freelance Rate Calculator",
    "icon": "💰",
    "tag": "Pricing",
-   "desc": "Calculate your ideal hourly or project rate based on your income goals and expenses."
+   "desc": "Calculate your ideal hourly or project rate based on your income goals and expenses.",
+   "glyph": "hand-coins"
   },
   {
    "cat": "freelance",
@@ -211,7 +236,8 @@
    "name": "Notice Period Calculator",
    "icon": "📅",
    "tag": "Career",
-   "desc": "Calculate your last working day based on your notice period and resignation date."
+   "desc": "Calculate your last working day based on your notice period and resignation date.",
+   "glyph": "calendar-clock"
   },
   {
    "cat": "freelance",
@@ -219,7 +245,8 @@
    "name": "Side Hustle Income Calculator",
    "icon": "💡",
    "tag": "Income",
-   "desc": "Estimate how much your side hustle can earn monthly and annually."
+   "desc": "Estimate how much your side hustle can earn monthly and annually.",
+   "glyph": "lightbulb"
   },
   {
    "cat": "freelance",
@@ -228,7 +255,8 @@
    "icon": "🧾",
    "tag": "Billing",
    "desc": "Create professional invoices for your freelance projects instantly.",
-   "popular": true
+   "popular": true,
+   "glyph": "receipt-text"
   },
   {
    "cat": "freelance",
@@ -236,7 +264,8 @@
    "name": "Project Profit Calculator",
    "icon": "📊",
    "tag": "Profit",
-   "desc": "Calculate the actual profit from any freelance project after expenses."
+   "desc": "Calculate the actual profit from any freelance project after expenses.",
+   "glyph": "chart-column-increasing"
   },
   {
    "cat": "freelance",
@@ -244,7 +273,8 @@
    "name": "Client Worth Calculator",
    "icon": "🤝",
    "tag": "Clients",
-   "desc": "Find out the lifetime value of a client to help you prioritise your best ones."
+   "desc": "Find out the lifetime value of a client to help you prioritise your best ones.",
+   "glyph": "handshake"
   },
   {
    "cat": "freelance",
@@ -252,7 +282,8 @@
    "name": "WFH Cost Calculator",
    "icon": "🏠",
    "tag": "Expenses",
-   "desc": "Calculate how much working from home is actually costing you per month."
+   "desc": "Calculate how much working from home is actually costing you per month.",
+   "glyph": "laptop"
   },
   {
    "cat": "freelance",
@@ -260,7 +291,8 @@
    "name": "Appraisal Simulator",
    "icon": "🎯",
    "tag": "Salary",
-   "desc": "Simulate your salary appraisal and calculate your new take-home pay."
+   "desc": "Simulate your salary appraisal and calculate your new take-home pay.",
+   "glyph": "target"
   },
   {
    "cat": "students",
@@ -269,7 +301,8 @@
    "icon": "🩺",
    "tag": "NEET",
    "desc": "Personalized NEET study schedule based on your weak subjects in Physics, Chemistry and Biology. Days countdown, chapter-wise planning and mock test slots included.",
-   "new": true
+   "new": true,
+   "glyph": "stethoscope"
   },
   {
    "cat": "students",
@@ -278,7 +311,8 @@
    "icon": "🎓",
    "tag": "Grades",
    "desc": "Calculate your CGPA from semester grades and credit hours instantly.",
-   "popular": true
+   "popular": true,
+   "glyph": "graduation-cap"
   },
   {
    "cat": "students",
@@ -286,7 +320,8 @@
    "name": "Percentage & Grade Calculator",
    "icon": "📊",
    "tag": "Grades",
-   "desc": "Convert marks to percentage and find your grade with ease."
+   "desc": "Convert marks to percentage and find your grade with ease.",
+   "glyph": "percent"
   },
   {
    "cat": "students",
@@ -294,7 +329,8 @@
    "name": "Study Planner",
    "icon": "📅",
    "tag": "Planning",
-   "desc": "Build a smart study schedule for NEET, JEE, UPSC or any exam based on your weak subjects and exam date."
+   "desc": "Build a smart study schedule for NEET, JEE, UPSC or any exam based on your weak subjects and exam date.",
+   "glyph": "calendar-days"
   },
   {
    "cat": "students",
@@ -303,7 +339,8 @@
    "icon": "✅",
    "tag": "Attendance",
    "desc": "Check if you meet the 75% attendance requirement and how many classes you can skip.",
-   "popular": true
+   "popular": true,
+   "glyph": "calendar-check"
   },
   {
    "cat": "students",
@@ -311,7 +348,8 @@
    "name": "Marks Needed Calculator",
    "icon": "🎯",
    "tag": "Grades",
-   "desc": "Find out exactly how many marks you need in finals to pass or get a distinction."
+   "desc": "Find out exactly how many marks you need in finals to pass or get a distinction.",
+   "glyph": "crosshair"
   },
   {
    "cat": "students",
@@ -319,7 +357,8 @@
    "name": "Scholarship Eligibility Checker",
    "icon": "🏆",
    "tag": "Finance",
-   "desc": "Check if your grades and profile meet common scholarship eligibility criteria."
+   "desc": "Check if your grades and profile meet common scholarship eligibility criteria.",
+   "glyph": "award"
   },
   {
    "cat": "students",
@@ -327,7 +366,8 @@
    "name": "Student Loan Calculator",
    "icon": "💳",
    "tag": "Finance",
-   "desc": "Calculate your student loan EMI and plan your repayment schedule."
+   "desc": "Calculate your student loan EMI and plan your repayment schedule.",
+   "glyph": "credit-card"
   },
   {
    "cat": "students",
@@ -335,7 +375,8 @@
    "name": "Career Aptitude Quiz",
    "icon": "🧭",
    "tag": "Career",
-   "desc": "Discover which career paths suit your skills, interests, and strengths."
+   "desc": "Discover which career paths suit your skills, interests, and strengths.",
+   "glyph": "compass"
   },
   {
    "cat": "utility",
@@ -343,7 +384,8 @@
    "name": "Meeting Cost Calculator",
    "icon": "💸",
    "tag": "Productivity",
-   "desc": "Find out how much that meeting is actually costing your company in real time."
+   "desc": "Find out how much that meeting is actually costing your company in real time.",
+   "glyph": "users"
   },
   {
    "cat": "utility",
@@ -351,7 +393,8 @@
    "name": "Pomodoro Timer",
    "icon": "🍅",
    "tag": "Productivity",
-   "desc": "Stay focused with 25-minute work sprints and built-in break reminders."
+   "desc": "Stay focused with 25-minute work sprints and built-in break reminders.",
+   "glyph": "timer"
   },
   {
    "cat": "utility",
@@ -359,7 +402,8 @@
    "name": "Reading Time Estimator",
    "icon": "📖",
    "tag": "Writing",
-   "desc": "Paste any text and instantly see how long it takes to read at different speeds."
+   "desc": "Paste any text and instantly see how long it takes to read at different speeds.",
+   "glyph": "book-open-text"
   },
   {
    "cat": "utility",
@@ -368,7 +412,8 @@
    "icon": "✍️",
    "tag": "Writing",
    "desc": "Count words, characters, sentences, and reading time in real time as you type.",
-   "popular": true
+   "popular": true,
+   "glyph": "type"
   },
   {
    "cat": "utility",
@@ -376,7 +421,8 @@
    "name": "Plagiarism Checker",
    "icon": "🔍",
    "tag": "Writing",
-   "desc": "Compare two texts to find similarity, shared phrases, and common words."
+   "desc": "Compare two texts to find similarity, shared phrases, and common words.",
+   "glyph": "file-search"
   },
   {
    "cat": "utility",
@@ -384,7 +430,8 @@
    "name": "Readability Score Analyzer",
    "icon": "📊",
    "tag": "Writing",
-   "desc": "Get your Flesch-Kincaid readability score and grade level instantly."
+   "desc": "Get your Flesch-Kincaid readability score and grade level instantly.",
+   "glyph": "glasses"
   },
   {
    "cat": "utility",
@@ -392,7 +439,8 @@
    "name": "Meta Title & Description Checker",
    "icon": "🔎",
    "tag": "SEO",
-   "desc": "Check your SEO title and meta description length with a live Google preview."
+   "desc": "Check your SEO title and meta description length with a live Google preview.",
+   "glyph": "search-code"
   },
   {
    "cat": "utility",
@@ -400,7 +448,8 @@
    "name": "Hashtag Generator",
    "icon": "#️⃣",
    "tag": "SEO",
-   "desc": "Generate relevant hashtags for Instagram, LinkedIn, and Twitter instantly."
+   "desc": "Generate relevant hashtags for Instagram, LinkedIn, and Twitter instantly.",
+   "glyph": "hash"
   },
   {
    "cat": "utility",
@@ -408,7 +457,8 @@
    "name": "Age Calculator",
    "icon": "🎂",
    "tag": "Everyday",
-   "desc": "Calculate your exact age in years, months, days, hours, and minutes."
+   "desc": "Calculate your exact age in years, months, days, hours, and minutes.",
+   "glyph": "cake"
   },
   {
    "cat": "utility",
@@ -416,7 +466,8 @@
    "name": "Roman Numeral Converter",
    "icon": "🏛️",
    "tag": "Everyday",
-   "desc": "Convert any number to Roman numerals and back instantly."
+   "desc": "Convert any number to Roman numerals and back instantly.",
+   "glyph": "columns-3"
   },
   {
    "cat": "utility",
@@ -424,7 +475,8 @@
    "name": "Time Zone Converter",
    "icon": "🌍",
    "tag": "Everyday",
-   "desc": "Convert time between 20+ world time zones for remote teams and meetings."
+   "desc": "Convert time between 20+ world time zones for remote teams and meetings.",
+   "glyph": "globe"
   },
   {
    "cat": "utility",
@@ -432,7 +484,8 @@
    "name": "Unit Converter",
    "icon": "📐",
    "tag": "Everyday",
-   "desc": "Convert length, weight, temperature, volume, speed, and area units."
+   "desc": "Convert length, weight, temperature, volume, speed, and area units.",
+   "glyph": "ruler-dimension-line"
   },
   {
    "cat": "utility",
@@ -440,7 +493,8 @@
    "name": "Password Strength Checker",
    "icon": "🔒",
    "tag": "Security",
-   "desc": "Check how strong your password is and get tips to make it unbreakable."
+   "desc": "Check how strong your password is and get tips to make it unbreakable.",
+   "glyph": "lock-keyhole"
   },
   {
    "cat": "utility",
@@ -449,7 +503,8 @@
    "icon": "📱",
    "tag": "Security",
    "desc": "Generate QR codes for any URL, text, email, or phone number instantly.",
-   "popular": true
+   "popular": true,
+   "glyph": "qr-code"
   }
  ],
  "guides": [
@@ -457,13 +512,15 @@
    "slug": "75-percent-attendance-rule",
    "name": "The 75% attendance rule in Indian colleges",
    "desc": "How the rule works, who it applies to and how to calculate the classes you can miss.",
-   "icon": "📝"
+   "icon": "📝",
+   "glyph": "notebook-pen"
   },
   {
    "slug": "percentage-grades-and-classes",
    "name": "Percentage, grades and class in Indian colleges",
    "desc": "Convert CGPA to percentage and understand distinction, first class and pass marks.",
-   "icon": "📝"
+   "icon": "📝",
+   "glyph": "notebook-pen"
   }
  ]
 }

@@ -37,7 +37,7 @@ CATS = {c['id']: c for c in DATA['categories']}
 TOOLS = DATA['tools']
 GUIDES = DATA['guides']
 TODAY = datetime.date.today().isoformat()
-ASSET_V = '20261214'
+ASSET_V = '20261214c'
 
 KNOWN_HOSTS = ['https://webtoolskit.github.io', 'https://webtoolskit.site', 'https://www.webtoolskit.site']
 
@@ -80,10 +80,38 @@ def abs_url(path):
 ICON_SEARCH = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 ICON_MENU = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
 ICON_ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+def glyph(name, size=22, cls='ic'):
+    """Inline reference to a symbol in /assets/icons.svg (Lucide, ISC)."""
+    return f'<svg class="{cls}" width="{size}" height="{size}" aria-hidden="true"><use href="/assets/icons.svg?v={ASSET_V}#{name}"/></svg>'
+
+
 ICON_CHECK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
 
 
 # ---------------------------------------------------------------- chrome
+# Animated illustration on the right of the home hero. Decorative only
+# (aria-hidden); all motion is CSS transform/opacity and stops under
+# prefers-reduced-motion. The numbers are examples, not live results.
+HERO_ART = '''<div class="hero-art" aria-hidden="true">
+  <svg class="ha-orbit" viewBox="0 0 520 520"><circle cx="260" cy="260" r="236"/><circle cx="260" cy="260" r="178"/><circle class="ha-orbit-dot" cx="260" cy="24" r="5"/><circle class="ha-orbit-dot ha-orbit-dot--2" cx="438" cy="260" r="3.5"/></svg>
+  <div class="ha-glow"></div>
+  <div class="ha-card">
+    <div class="ha-card-top"><span class="ha-label">EMI · Home loan</span><span class="ha-pill">Monthly</span></div>
+    <div class="ha-figure"><span class="ha-cur">₹</span><span class="ha-num" data-count-to="24350">24,350</span></div>
+    <div class="ha-sub">₹25 lakh · 8.5% · 20 years</div>
+    <div class="ha-body">
+      <svg class="ha-donut" viewBox="0 0 120 120"><circle class="ha-track" cx="60" cy="60" r="48"/><circle class="ha-arc ha-arc--p" cx="60" cy="60" r="48" pathLength="100"/><circle class="ha-arc ha-arc--i" cx="60" cy="60" r="48" pathLength="100"/></svg>
+      <ul class="ha-legend"><li><i class="k-p"></i>Principal <b>43%</b></li><li><i class="k-i"></i>Interest <b>57%</b></li></ul>
+    </div>
+    <div class="ha-bars"><span style="--h:34%"></span><span style="--h:48%"></span><span style="--h:41%"></span><span style="--h:63%"></span><span style="--h:55%"></span><span style="--h:78%"></span><span style="--h:70%"></span><span style="--h:92%"></span></div>
+  </div>
+  <div class="ha-chip ha-chip--a"><span class="ha-chip-ico"><svg width="18" height="18"><use href="/assets/icons.svg#scale"/></svg></span><span><b>BMI 22.4</b><small>Healthy range</small></span></div>
+  <div class="ha-chip ha-chip--b"><span class="ha-chip-ico"><svg width="18" height="18"><use href="/assets/icons.svg#calendar-check"/></svg></span><span><b>78% attendance</b><small>Safe to skip 2</small></span></div>
+  <div class="ha-chip ha-chip--c"><span class="ha-chip-ico"><svg width="18" height="18"><use href="/assets/icons.svg#receipt-text"/></svg></span><span><b>GST ₹1,800</b><small>18% on ₹10,000</small></span></div>
+  <span class="ha-spark ha-spark--1"></span><span class="ha-spark ha-spark--2"></span><span class="ha-spark ha-spark--3"></span>
+</div>'''
+
+
 def header_html(active):
     links = []
     for c in DATA['categories']:
@@ -112,7 +140,9 @@ def footer_html():
         '<!-- wtk:footer -->\n'
         '<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid">'
         '<div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a>'
-        '<p>50 free calculators and tools for money, health, work and study. No sign-up, nothing to install, and your inputs stay in your browser.</p></div>'
+        '<p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p>'
+        '<p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p>'
+        f'<a class="wtk-footer-mail" href="{page_path("legal/contact.html")}">{glyph("mail", 16)} Write to us</a></div>'
         f'<div><h2>Tools</h2><ul>{tools}<li><a href="/blog/">Guides</a></li></ul></div>'
         f'<div><h2>Popular</h2><ul>{pop}</ul></div>'
         f'<div><h2>Company</h2><ul><li><a href="{page_path("about.html")}">About</a></li><li><a href="{page_path("legal/contact.html")}">Contact</a></li>'
@@ -128,13 +158,14 @@ def footer_html():
 def head_extras(rel, title, has_og_image):
     parts = [
         '<!-- wtk:head -->',
-        '<meta name="theme-color" content="#0A0B10">',
+        '<meta name="theme-color" content="#000000">',
         '<meta name="color-scheme" content="dark">',
         '<link rel="icon" href="/favicon.ico" sizes="48x48">',
         '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
         '<link rel="manifest" href="/site.webmanifest">',
         '<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>',
+        '<link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>',
         f'<link rel="stylesheet" href="/assets/css/site.css?v={ASSET_V}">',
     ]
     if not has_og_image:
@@ -209,7 +240,7 @@ def tool_card(t, show_cat=False):
     new = '<span class="t-new">NEW</span>' if t.get('new') else ''
     tag = CATS[t['cat']]['name'] if show_cat else t['tag']
     return (f'<a class="t-card" data-cat="{t["cat"]}" href="{tool_href(t)}">'
-            f'<div class="t-top"><span class="t-ico" aria-hidden="true">{t["icon"]}</span><span class="t-tag">{e(tag)}</span></div>'
+            f'<div class="t-top"><span class="t-ico" aria-hidden="true">{glyph(t["glyph"])}</span><span class="t-tag">{e(tag)}</span></div>'
             f'<h3>{e(t["name"])}{new}</h3><p>{e(t["desc"])}</p><span class="t-go">Open tool {ICON_ARROW}</span></a>')
 
 
@@ -219,17 +250,20 @@ def build_home():
         ts = [t for t in TOOLS if t['cat'] == c['id']]
         chips = ''.join(f'<span>{e(t["name"].replace(" Calculator", ""))}</span>' for t in ts[:4])
         cat_cards.append(
-            f'<a class="cat-card" data-cat="{c["id"]}" href="/{c["id"]}/"><span class="k-ico" aria-hidden="true">{c["icon"]}</span>'
+            f'<a class="cat-card" data-cat="{c["id"]}" href="/{c["id"]}/"><span class="k-ico" aria-hidden="true">{glyph(c["glyph"], 24)}</span>'
             f'<span class="k-count">{len(ts)} tools</span><h3>{c["name"]}</h3><p>{e(c["blurb"])}</p>'
             f'<div class="k-tools">{chips}<span>+{len(ts) - 4} more</span></div></a>')
     popular = ''.join(tool_card(t, True) for t in TOOLS if t.get('popular'))
     g = GUIDES[0]
     body = f'''<section class="hub-hero">
+ <div class="hub-hero-copy">
   <div class="wtk-eyebrow">50 free tools · No sign-up</div>
   <h1>Clear answers for <span class="wtk-grad">everyday decisions.</span></h1>
   <p class="lede">Calculators and tools for money, health, freelancing, study and daily life. Fast, private and free. Your numbers stay in your browser.</p>
-  <button class="hub-search" type="button" data-open-search aria-label="Search all tools">{ICON_SEARCH}<span>Try “EMI”, “BMI”, “attendance” or “word count”</span><span class="wtk-kbd" data-kbd-mod>Ctrl K</span></button>
+  <button class="hub-search" type="button" data-open-search aria-label="Search all tools">{ICON_SEARCH}<span><span class="q-long">Try “EMI”, “BMI”, “attendance” or “word count”</span><span class="q-short">Search 50 tools, e.g. “EMI”</span></span><span class="wtk-kbd" data-kbd-mod>Ctrl K</span></button>
   <div class="hub-proof"><span>{ICON_CHECK} Free, with no limits</span><span>{ICON_CHECK} Nothing to install</span><span>{ICON_CHECK} Built for India, useful anywhere</span></div>
+ </div>
+ {HERO_ART}
 </section>
 
 <section class="hub-section" aria-labelledby="h-cats">
@@ -250,9 +284,9 @@ def build_home():
 <section class="hub-section" aria-labelledby="h-why">
   <div class="hub-section-head"><div><h2 id="h-why">Why people trust WebToolsKit</h2></div></div>
   <div class="value-grid">
-    <div class="value"><div class="v-ico">{ICON_CHECK}</div><h3>Private by design</h3><p>Every calculation runs in your browser. We don't ask for an account and we don't store what you type.</p></div>
-    <div class="value"><div class="v-ico">{ICON_CHECK}</div><h3>Formulas you can check</h3><p>Each tool explains how it works, with the formula and worked examples, so you can see where a number comes from.</p></div>
-    <div class="value"><div class="v-ico">{ICON_CHECK}</div><h3>Made for real life in India</h3><p>Rupees, lakhs and crores, Indian BMI cut-offs, SPPU attendance rules and GST invoices, all built in.</p></div>
+    <div class="value"><div class="v-ico">{glyph("lock-keyhole", 20)}</div><h3>Private by design</h3><p>Every calculation runs in your browser. We don't ask for an account and we don't store what you type.</p></div>
+    <div class="value"><div class="v-ico">{glyph("sigma", 20)}</div><h3>Formulas you can check</h3><p>Each tool explains how it works, with the formula and worked examples, so you can see where a number comes from.</p></div>
+    <div class="value"><div class="v-ico">{glyph("map-pin", 20)}</div><h3>Made for real life in India</h3><p>Rupees, lakhs and crores, Indian BMI cut-offs, SPPU attendance rules and GST invoices, all built in.</p></div>
   </div>
 </section>'''
     jsonld = [
@@ -266,11 +300,11 @@ def build_home():
 
 def build_category(c, title, desc, prose):
     ts = [t for t in TOOLS if t['cat'] == c['id']]
-    chips = ''.join(f'<a href="/{x["id"]}/"{" aria-current=\"page\"" if x["id"] == c["id"] else ""}>{x["icon"]} {x["name"]}</a>' for x in DATA['categories'])
+    chips = ''.join(f'<a href="/{x["id"]}/"{" aria-current=\"page\"" if x["id"] == c["id"] else ""}>{glyph(x["glyph"], 16)} {x["name"]}</a>' for x in DATA['categories'])
     words = c['title'].split(' ')
     h1 = ' '.join(words[:-2]) + f' <span class="acc">{" ".join(words[-2:])}</span>'
     body = f'''<section class="cat-hero">
-  <div class="wtk-eyebrow">{c["icon"]} {c["name"]} · {len(ts)} free tools</div>
+  <div class="wtk-eyebrow">{glyph(c["glyph"], 16)} {c["name"]} · {len(ts)} free tools</div>
   <h1>{h1}</h1>
   <p>{e(c["lede"])}</p>
   <nav class="chips" aria-label="Categories">{chips}</nav>
@@ -290,7 +324,7 @@ def build_category(c, title, desc, prose):
 
 def build_blog():
     cards = ''.join(
-        f'<a class="t-card" href="{guide_href(g)}" style="--k:var(--c-blog)"><div class="t-top"><span class="t-ico" aria-hidden="true">{g["icon"]}</span><span class="t-tag">Guide</span></div>'
+        f'<a class="t-card" href="{guide_href(g)}" style="--k:var(--c-blog)"><div class="t-top"><span class="t-ico" aria-hidden="true">{glyph(g["glyph"])}</span><span class="t-tag">Guide</span></div>'
         f'<h3>{e(g["name"])}</h3><p>{e(g["desc"])}</p><span class="t-go">Read guide {ICON_ARROW}</span></a>' for g in GUIDES)
     body = f'''<section class="cat-hero">
   <div class="wtk-eyebrow">Guides</div>
@@ -306,7 +340,7 @@ def build_blog():
 
 
 def build_404():
-    cards = ''.join(f'<a class="t-card" data-cat="{c["id"]}" href="/{c["id"]}/"><div class="t-top"><span class="t-ico" aria-hidden="true">{c["icon"]}</span></div><h3>{c["name"]}</h3><p>{e(c["blurb"])}</p></a>' for c in DATA['categories'])
+    cards = ''.join(f'<a class="t-card" data-cat="{c["id"]}" href="/{c["id"]}/"><div class="t-top"><span class="t-ico" aria-hidden="true">{glyph(c["glyph"])}</span></div><h3>{c["name"]}</h3><p>{e(c["blurb"])}</p></a>' for c in DATA['categories'])
     body = f'''<section class="cat-hero" style="text-align:left">
   <div class="wtk-eyebrow">Error 404</div>
   <h1>This page took <span class="acc">a day off.</span></h1>
@@ -366,9 +400,9 @@ def rewrite_urls(s, rel):
 def write_search_index():
     p = os.path.join(ROOT, 'assets', 'js', 'site.js')
     s = open(p, encoding='utf-8').read()
-    idx = [{'name': t['name'], 'icon': t['icon'], 'cat': t['cat'], 'tag': t['tag'], 'desc': t['desc'], 'url': tool_href(t),
+    idx = [{'name': t['name'], 'icon': t['glyph'], 'cat': t['cat'], 'tag': t['tag'], 'desc': t['desc'], 'url': tool_href(t),
             **({'popular': True} if t.get('popular') else {})} for t in TOOLS]
-    idx += [{'name': g['name'], 'icon': g['icon'], 'cat': 'blog', 'tag': 'Guide', 'desc': g['desc'], 'url': guide_href(g)} for g in GUIDES]
+    idx += [{'name': g['name'], 'icon': g['glyph'], 'cat': 'blog', 'tag': 'Guide', 'desc': g['desc'], 'url': guide_href(g)} for g in GUIDES]
     block = '/* INDEX:START */\n  var TOOLS = ' + json.dumps(idx, ensure_ascii=False) + ';\n  /* INDEX:END */'
     s = re.sub(r'/\* INDEX:START \*/.*?/\* INDEX:END \*/', lambda m: block, s, flags=re.S)
     open(p, 'w', encoding='utf-8').write(s)

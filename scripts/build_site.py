@@ -329,6 +329,8 @@ def sync_page(rel):
     p = os.path.join(ROOT, rel)
     s = open(p, encoding='utf-8').read()
     if '<!-- wtk:header -->' not in s:
+        if rel not in ('googlead398e728c3baf4a.html',):
+            open(p, 'w', encoding='utf-8').write(rewrite_urls(s, rel))
         return False
     d = rel.split('/')[0] if '/' in rel else None
     active = d if d in CATS or d == 'blog' else None

@@ -1,0 +1,11 @@
+// Cloudflare Workers static-assets config (Cloudflare's recommended way to host a static site).
+// No Worker script: Cloudflare serves the files in this folder directly. See DEPLOY.md.
+{
+  "name": "webtoolskit",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -1,0 +1,12 @@
+# Files Cloudflare should not publish
+.git
+.github
+scripts
+data
+wrangler.jsonc
+site.config.json
+README.md
+DEPLOY.md
+LICENSE
+.assetsignore
+.gitignore

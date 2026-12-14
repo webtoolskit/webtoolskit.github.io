@@ -201,7 +201,7 @@ img,svg{max-width:100%}
 input[type=number],input[type=text],input[type=date],input[type=time],input[type=email],input[type=url],input[type=password],input[type=search],input:not([type]),select,textarea{
   background:var(--ink-2);border:1px solid var(--line);border-radius:12px;color:var(--text);font-family:var(--font-sans);font-size:1rem;transition:border-color .15s,box-shadow .15s,background .15s}
 input:hover,select:hover,textarea:hover{border-color:var(--line-strong)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:var(--ring);background:var(--ink-1)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 40%,transparent);background:var(--ink-1)}
 input::placeholder,textarea::placeholder{color:#5F6580}
 select{color-scheme:dark}
 input[type=date],input[type=time]{color-scheme:dark}

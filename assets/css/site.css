@@ -545,3 +545,6 @@ body{background-image:
   background:linear-gradient(90deg,transparent,rgba(252,163,17,.45) 50%,transparent)}
 @media (min-width:901px){.hub-hero{align-items:start}.hub-hero-copy{padding-top:12px}}
 .wtk-header::after{background:linear-gradient(90deg,transparent 0%,rgba(252,163,17,.25) 15%,rgba(252,163,17,.85) 50%,rgba(252,163,17,.25) 85%,transparent 100%)}
+/* Footer strip bleeds full width without widening the page */
+.wtk-footer{overflow:hidden;overflow:clip}
+.wtk-footer::before{top:0}

@@ -1,0 +1,23 @@
+# Cloudflare Pages response headers (ignored by GitHub Pages).
+# Docs: https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Fonts and brand files never change in place: cache for a year.
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/brand/*
+  Cache-Control: public, max-age=2592000
+
+# CSS/JS carry ?v=… in every page; a week keeps repeat visits fast and edits safe.
+/assets/css/*
+  Cache-Control: public, max-age=604800
+/assets/js/*
+  Cache-Control: public, max-age=604800
+/wtk-charts.js
+  Cache-Control: public, max-age=86400

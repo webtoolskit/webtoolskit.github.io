@@ -1,11 +1,11 @@
 /**
  * WebToolsKit Chart Library v1.0
- * Reusable charts for all tools — dark theme, yellow/teal accent
+ * Reusable charts for all tools — Midnight Iris theme, colours follow the page accent
  * Uses Chart.js (loaded via CDN)
  * 
  * HOW TO USE:
  * 1. Add this script to your HTML page (after Chart.js CDN):
- *    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+ *    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
  *    <script src="/wtk-charts.js"></script>
  * 
  * 2. Add a canvas element where you want the chart:
@@ -18,27 +18,34 @@
 const WTKCharts = (() => {
 
   // ── Brand tokens (matches your site exactly) ──────────────────────
-  const C = {
-    bg:       '#0f1117',
-    card:     '#1a1d27',
-    border:   '#2a2d3a',
-    white:    '#ffffff',
-    grey:     '#8b8fa8',
-    light:    '#c8cad8',
-    yellow:   '#f5c518',
-    yellow2:  '#e6b800',
-    teal:     '#1D9E75',
-    teal2:    '#0f6e52',
-    red:      '#c50337',
-    purple:   '#6c63ff',
+  // Palette follows the site design tokens (assets/css/site.css), so each
+  // category page charts in its own accent colour.
+  const css = (name, fallback) => {
+    try { const v = getComputedStyle(document.body).getPropertyValue(name).trim(); return v || fallback; } catch (e) { return fallback; }
   };
+  const hexToRgb = (h) => { h = h.replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); const n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255].join(','); };
+  const C = {
+    bg:       '#0F121A',
+    card:     '#131620',
+    border:   '#242838',
+    white:    '#F4F5FA',
+    grey:     '#9196AD',
+    light:    '#CFD2E0',
+    yellow:   css('--accent', '#8B7CFF'),
+    yellow2:  css('--accent-2', '#38BDF8'),
+    teal:     '#38BDF8',
+    teal2:    '#0EA5E9',
+    red:      '#FB7185',
+    purple:   '#8B7CFF',
+  };
+  const RGB1 = hexToRgb(C.yellow.startsWith('#') ? C.yellow : '#8B7CFF');
 
   // ── Global Chart.js defaults ───────────────────────────────────────
   const applyGlobalDefaults = () => {
     if (typeof Chart === 'undefined') return;
     Chart.defaults.color          = C.grey;
     Chart.defaults.borderColor    = C.border;
-    Chart.defaults.font.family    = "'DM Sans', sans-serif";
+    Chart.defaults.font.family    = "'Plus Jakarta Sans', system-ui, sans-serif";
     Chart.defaults.font.size      = 12;
     Chart.defaults.plugins.legend.labels.color     = C.light;
     Chart.defaults.plugins.legend.labels.boxWidth  = 12;
@@ -61,18 +68,18 @@ const WTKCharts = (() => {
   // ── Yellow gradient helper ─────────────────────────────────────────
   const yellowGradient = (ctx, chartArea) => {
     const gradient = ctx.createLinearGradient(0, chartArea.top, 0, chartArea.bottom);
-    gradient.addColorStop(0,   'rgba(245,197,24,0.35)');
-    gradient.addColorStop(0.6, 'rgba(245,197,24,0.08)');
-    gradient.addColorStop(1,   'rgba(245,197,24,0.00)');
+    gradient.addColorStop(0,   `rgba(${RGB1},0.35)`);
+    gradient.addColorStop(0.6, `rgba(${RGB1},0.08)`);
+    gradient.addColorStop(1,   `rgba(${RGB1},0.00)`);
     return gradient;
   };
 
   // ── Teal gradient helper ───────────────────────────────────────────
   const tealGradient = (ctx, chartArea) => {
     const gradient = ctx.createLinearGradient(0, chartArea.top, 0, chartArea.bottom);
-    gradient.addColorStop(0,   'rgba(29,158,117,0.35)');
-    gradient.addColorStop(0.6, 'rgba(29,158,117,0.08)');
-    gradient.addColorStop(1,   'rgba(29,158,117,0.00)');
+    gradient.addColorStop(0,   'rgba(56,189,248,0.35)');
+    gradient.addColorStop(0.6, 'rgba(56,189,248,0.08)');
+    gradient.addColorStop(1,   'rgba(56,189,248,0.00)');
     return gradient;
   };
 
@@ -465,12 +472,12 @@ const WTKCharts = (() => {
           c.fill();
 
           c.fillStyle = C.white;
-          c.font = `bold 18px 'Outfit', sans-serif`;
+          c.font = `bold 18px 'Plus Jakarta Sans', sans-serif`;
           c.textAlign = 'center';
           c.fillText(`${value}`, cx, cy - 20);
 
           c.fillStyle = C.grey;
-          c.font = `12px 'DM Sans', sans-serif`;
+          c.font = `12px 'Plus Jakarta Sans', sans-serif`;
           c.fillText(label, cx, cy - 4);
           c.restore();
         }

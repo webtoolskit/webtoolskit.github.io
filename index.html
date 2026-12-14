@@ -1,493 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebToolsKit: 50 Free Online Calculators and Tools</title>
+<meta name="description" content="Free calculators and tools for money, health, freelancing, students and everyday tasks. EMI, SIP, BMI, CGPA, attendance, word counter and more. No sign-up.">
+<link rel="canonical" href="https://webtoolskit.site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WebToolsKit">
+<meta property="og:url" content="https://webtoolskit.site/">
+<meta property="og:title" content="WebToolsKit: 50 Free Online Calculators and Tools">
+<meta property="og:description" content="Free calculators and tools for money, health, freelancing, students and everyday tasks. EMI, SIP, BMI, CGPA, attendance, word counter and more. No sign-up.">
+<meta property="og:image" content="https://webtoolskit.site/assets/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WebToolsKit: 50 Free Online Calculators and Tools">
+<meta name="twitter:description" content="Free calculators and tools for money, health, freelancing, students and everyday tasks. EMI, SIP, BMI, CGPA, attendance, word counter and more. No sign-up.">
+<meta name="twitter:image" content="https://webtoolskit.site/assets/og-default.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YRK4J620DC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-YRK4J620DC');
-</script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5101151033081308"
-     crossorigin="anonymous"></script>
-  <meta charset="UTF-8"/>
-  <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
-  <link rel="canonical" href="https://webtoolskit.github.io/"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>WebToolsKit — Free Online Toolkit with 50 Calculators, No Signup</title>
-<meta name="description" content="Free online toolkit with 50 calculators — finance, health, freelance, students and everyday use. EMI, BMI, CGPA, NEET planner, QR code, invoice and more. No signup, forever free.">
-  <!-- Open Graph -->
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://webtoolskit.github.io/"/>
-<meta property="og:title" content="WebToolsKit — Free Online Toolkit with 50 Calculators, No Signup"/>
-<meta property="og:description" content="50 free online calculators for finance, health, freelance, students and everyday use. EMI, BMI, CGPA, NEET planner, QR code, invoice and more. No signup, no cost, forever free."/>
-<meta property="og:image" content="https://webtoolskit.github.io/assets/og-default.png"/>
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:url" content="https://webtoolskit.github.io/"/>
-<meta name="twitter:title" content="WebToolsKit — Free Online Toolkit with 50 Calculators, No Signup"/>
-<meta name="twitter:description" content="50 free online calculators for finance, health, freelance, students and everyday use. EMI, BMI, CGPA, NEET planner, QR code, invoice and more. No signup, no cost, forever free."/>
-<meta name="twitter:image" content="https://webtoolskit.github.io/assets/og-default.png"/>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{
-      --bg:#0f1117;
-      --nav:#000000;
-      --footer:#000000;
-      --card:#1a1d27;
-      --card-hover:#1e2130;
-      --input:#222533;
-      --border:#2a2d3a;
-      --white:#ffffff;
-      --grey:#8b8fa8;
-      --light:#c8cad8;
-      --orange:#ff5500;
-      --green:#00e64d;
-      --purple:#6c63ff;
-      --yellow:#f5c518;
-      --red:#c50337;
-    }
-
-    /* ── SEARCH ── */
-    .search-wrap{position:relative;margin-left:8px}
-    .search-btn{background:transparent;border:1px solid var(--border);color:var(--grey);padding:7px 14px;border-radius:8px;cursor:pointer;font-size:.85rem;font-family:'DM Sans',sans-serif;font-weight:600;transition:all .2s;display:flex;align-items:center;gap:6px}
-    .search-btn:hover{color:var(--white);border-color:rgba(255,255,255,.3)}
-    .search-box{display:none;position:absolute;top:calc(100% + 10px);right:0;width:320px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px;z-index:200;box-shadow:0 20px 40px rgba(0,0,0,.5)}
-    .search-box.open{display:block}
-    .search-input{width:100%;background:#0f1117;border:1px solid var(--border);border-radius:10px;padding:10px 14px;color:var(--white);font-size:.9rem;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
-    .search-input:focus{border-color:var(--orange)}
-    .search-results{margin-top:8px;max-height:300px;overflow-y:auto}
-    .search-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--light);font-size:.85rem;transition:background .15s}
-    .search-item:hover{background:rgba(255,255,255,.06);color:var(--white)}
-    .search-item-icon{font-size:1rem;width:24px;text-align:center;flex-shrink:0}
-    .search-empty{font-size:.82rem;color:var(--grey);text-align:center;padding:16px 0;font-family:'DM Sans',sans-serif}
-    html{scroll-behavior:smooth}
-    body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
-    /* ── NAV ── */
-    nav{display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--nav);backdrop-filter:blur(16px);z-index:100}
-    .logo{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;text-decoration:none;color:var(--white);letter-spacing:.5px;font-style:italic}
-    .logo span{background:linear-gradient(90deg,var(--orange),var(--red));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .nav-links{display:flex;align-items:center;gap:4px}
-    .nav-link{color:var(--grey);text-decoration:none;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:8px;transition:all .2s;border:1px solid transparent;font-family:'DM Sans',sans-serif}
-    .nav-link:hover{color:var(--white);border-color:var(--border)}
-    .nav-link.finance:hover{color:var(--orange);border-color:rgba(255,85,0,.3)}
-    .nav-link.health:hover{color:var(--green);border-color:rgba(0,230,77,.3)}
-    .nav-link.freelance:hover{color:var(--purple);border-color:rgba(108,99,255,.3)}
-    .nav-link.students:hover{color:var(--yellow);border-color:rgba(245,197,24,.3)}
-    .nav-link.utility:hover{color:var(--red);border-color:rgba(197,3,55,.3)}
-    .nav-about{color:var(--grey);text-decoration:none;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:8px;transition:all .2s;border:1px solid var(--border);margin-right:6px;font-family:'DM Sans',sans-serif}
-    .nav-about:hover{color:var(--white);border-color:rgba(255,255,255,.3)}
-    /* ── HERO ── */
-    .hero{text-align:center;padding:110px 20px 90px;position:relative;overflow:hidden;background:var(--bg)}
-    .hero::before{content:'';position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:900px;height:600px;background:radial-gradient(ellipse,rgba(255,85,0,0.07) 0%,rgba(108,99,255,0.05) 40%,transparent 70%);pointer-events:none}
-    .hero-eyebrow{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--light);font-size:.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:7px 20px;border-radius:100px;margin-bottom:32px;font-family:'DM Mono',monospace}
-    .hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,6.5rem);font-weight:700;line-height:1;letter-spacing:-3px;margin-bottom:24px;font-style:italic;color:var(--white)}
-    .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--orange),var(--red));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .hero-sub{font-size:1.05rem;color:var(--grey);max-width:520px;margin:0 auto 48px;line-height:1.7;font-family:'DM Sans',sans-serif}
-    .hero-stats{display:flex;justify-content:center;margin:0 auto 48px;border:1px solid var(--border);border-radius:16px;overflow:hidden;max-width:560px;background:var(--card)}
-    .stat{padding:22px 0;border-right:1px solid var(--border);text-align:center;flex:1}
-    .stat:last-child{border-right:none}
-    .stat-num{font-family:'DM Mono',monospace;font-size:2rem;font-weight:500;color:var(--white);display:block}
-    .stat-label{font-size:.72rem;color:var(--grey);margin-top:4px;text-transform:uppercase;letter-spacing:1px;font-family:'DM Mono',monospace}
-    .hero-cta{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;border-radius:12px;background:var(--white);color:#0f1117;font-size:.95rem;font-weight:700;text-decoration:none;font-family:'Outfit',sans-serif;transition:all .2s}
-    .hero-cta:hover{background:var(--light);transform:translateY(-2px)}
-    /* ── UTILITY BANNER CARD ── */
-    .utility-banner-wrap{max-width:1280px;margin:0 auto;padding:0 40px}
-    .utility-banner{background:#c50337;padding:40px 52px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--white);position:relative;overflow:hidden;border-radius:24px;box-shadow:0 20px 60px rgba(197,3,55,.35),0 8px 24px rgba(197,3,55,.2);transition:transform .25s,box-shadow .25s}
-    .utility-banner:hover{transform:translateY(-3px);box-shadow:0 28px 70px rgba(197,3,55,.45),0 12px 32px rgba(197,3,55,.25)}
-    .utility-banner::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.05);pointer-events:none}
-    .utility-banner::after{content:'';position:absolute;bottom:-80px;left:30%;width:200px;height:200px;border-radius:50%;background:rgba(0,0,0,.08);pointer-events:none}
-    .ub-left{display:flex;align-items:center;gap:24px;position:relative;z-index:1}
-    .ub-icon{width:68px;height:68px;border-radius:18px;background:rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center;font-size:2.2rem;flex-shrink:0}
-    .ub-tag{font-family:'DM Mono',monospace;font-size:.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:6px}
-    .ub-title{font-family:'Outfit',sans-serif;font-size:1.9rem;font-weight:800;letter-spacing:-.5px;margin-bottom:6px;color:var(--white)}
-    .ub-desc{font-size:.92rem;color:rgba(255,255,255,.85);line-height:1.5;font-family:'DM Sans',sans-serif}
-    .ub-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-    .ub-pill{background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.9);font-family:'DM Mono',monospace;font-size:.7rem;font-weight:500;padding:4px 12px;border-radius:100px}
-    .ub-right{position:relative;z-index:1;flex-shrink:0}
-    .ub-cta{display:inline-flex;align-items:center;gap:10px;background:rgba(0,0,0,.25);border:2px solid rgba(255,255,255,.4);color:var(--white);font-size:.95rem;font-weight:700;padding:14px 28px;border-radius:12px;transition:all .2s;font-family:'Outfit',sans-serif;white-space:nowrap}
-    .ub-cta:hover{background:rgba(0,0,0,.4);border-color:rgba(255,255,255,.8)}
-    .ub-cta svg{transition:transform .2s}
-    .utility-banner:hover .ub-cta svg{transform:translateX(4px)}
-    /* ── NICHE CARDS ── */
-    .niches-section{max-width:1280px;margin:0 auto;padding:60px 40px 100px}
-    .section-label{font-family:'DM Mono',monospace;font-size:.72rem;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-bottom:28px;text-align:center}
-    .niches-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-    .niche-card{border-radius:28px;padding:40px;text-decoration:none;color:var(--white);transition:all .3s;position:relative;overflow:hidden;display:block;border:1px solid transparent}
-    .niche-card:hover{transform:translateY(-6px)}
-    /* FINANCE */
-    .card-finance{background:linear-gradient(135deg,#2a1200 0%,#1a0c00 30%,#0f0700 60%,#1e1000 100%);border-color:rgba(255,85,0,.2)}
-    .card-finance:hover{border-color:rgba(255,85,0,.6);box-shadow:0 32px 64px rgba(255,85,0,.2),0 0 0 1px rgba(255,85,0,.1)}
-    .card-finance .nc-glow{background:radial-gradient(circle,rgba(255,85,0,.2) 0%,transparent 70%)}
-    .card-finance .nc-icon{background:linear-gradient(135deg,#ff5500,#ff2200);box-shadow:0 8px 24px rgba(255,85,0,.5)}
-    .card-finance .nc-tag{color:#ff7733;background:rgba(255,85,0,.15);border-color:rgba(255,85,0,.3)}
-    .card-finance .nc-title{background:linear-gradient(90deg,#ffffff,#ffccaa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .card-finance .nc-cta{color:#ff6622}
-    .card-finance .tool-pill{background:rgba(255,85,0,.1);border-color:rgba(255,85,0,.25);color:#ff9966}
-    .card-finance .nc-count{color:#ff6622}
-    /* HEALTH */
-    .card-health{background:linear-gradient(135deg,#002a10 0%,#001a0a 30%,#000f06 60%,#001e0c 100%);border-color:rgba(0,230,77,.18)}
-    .card-health:hover{border-color:rgba(0,230,77,.55);box-shadow:0 32px 64px rgba(0,230,77,.15),0 0 0 1px rgba(0,230,77,.08)}
-    .card-health .nc-glow{background:radial-gradient(circle,rgba(0,230,77,.18) 0%,transparent 70%)}
-    .card-health .nc-icon{background:linear-gradient(135deg,#00e64d,#00c43f);box-shadow:0 8px 24px rgba(0,230,77,.45)}
-    .card-health .nc-tag{color:#00e64d;background:rgba(0,230,77,.12);border-color:rgba(0,230,77,.25)}
-    .card-health .nc-title{background:linear-gradient(90deg,#ffffff,#aaffcc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .card-health .nc-cta{color:#00dd44}
-    .card-health .tool-pill{background:rgba(0,230,77,.08);border-color:rgba(0,230,77,.22);color:#44ff88}
-    .card-health .nc-count{color:#00cc44}
-    /* FREELANCE */
-    .card-freelance{background:linear-gradient(135deg,#150d2e 0%,#0d0820 30%,#07050f 60%,#100a22 100%);border-color:rgba(108,99,255,.2)}
-    .card-freelance:hover{border-color:rgba(108,99,255,.6);box-shadow:0 32px 64px rgba(108,99,255,.2),0 0 0 1px rgba(108,99,255,.1)}
-    .card-freelance .nc-glow{background:radial-gradient(circle,rgba(108,99,255,.2) 0%,transparent 70%)}
-    .card-freelance .nc-icon{background:linear-gradient(135deg,#6c63ff,#4f46e5);box-shadow:0 8px 24px rgba(108,99,255,.5)}
-    .card-freelance .nc-tag{color:#8880ff;background:rgba(108,99,255,.12);border-color:rgba(108,99,255,.28)}
-    .card-freelance .nc-title{background:linear-gradient(90deg,#ffffff,#ccbbff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .card-freelance .nc-cta{color:#7c74ff}
-    .card-freelance .tool-pill{background:rgba(108,99,255,.08);border-color:rgba(108,99,255,.25);color:#a09aff}
-    .card-freelance .nc-count{color:#8880ff}
-    /* STUDENTS */
-    .card-students{background:linear-gradient(135deg,#2a2200 0%,#1a1500 30%,#0f0d00 60%,#1e1a00 100%);border-color:rgba(245,197,24,.18)}
-    .card-students:hover{border-color:rgba(245,197,24,.55);box-shadow:0 32px 64px rgba(245,197,24,.15),0 0 0 1px rgba(245,197,24,.08)}
-    .card-students .nc-glow{background:radial-gradient(circle,rgba(245,197,24,.18) 0%,transparent 70%)}
-    .card-students .nc-icon{background:linear-gradient(135deg,#f5c518,#e6b800);box-shadow:0 8px 24px rgba(245,197,24,.45)}
-    .card-students .nc-tag{color:#f5c518;background:rgba(245,197,24,.12);border-color:rgba(245,197,24,.28)}
-    .card-students .nc-title{background:linear-gradient(90deg,#ffffff,#fff0aa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .card-students .nc-cta{color:#e6b800}
-    .card-students .tool-pill{background:rgba(245,197,24,.08);border-color:rgba(245,197,24,.25);color:#f5d060}
-    .card-students .nc-count{color:#e6b800}
-    /* CARD INTERNALS */
-    .nc-glow{position:absolute;top:-40px;right:-40px;width:220px;height:220px;border-radius:50%;pointer-events:none}
-    .nc-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;position:relative;z-index:1}
-    .nc-icon{width:60px;height:60px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.7rem}
-    .nc-count{font-family:'DM Mono',monospace;font-size:.82rem;font-weight:500}
-    .nc-tag{display:inline-block;font-family:'DM Mono',monospace;font-size:.65rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;border:1px solid;padding:4px 12px;border-radius:100px;margin-bottom:12px;position:relative;z-index:1}
-    .nc-title{font-family:'Outfit',sans-serif;font-size:1.6rem;font-weight:800;letter-spacing:-.5px;margin-bottom:10px;position:relative;z-index:1}
-    .nc-desc{font-size:.9rem;color:rgba(255,255,255,.6);line-height:1.7;margin-bottom:22px;position:relative;z-index:1;font-family:'DM Sans',sans-serif}
-    .tool-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:26px;position:relative;z-index:1}
-    .tool-pill{font-size:.72rem;font-weight:600;border:1px solid;padding:5px 12px;border-radius:100px;font-family:'DM Mono',monospace}
-    .nc-cta{display:flex;align-items:center;gap:7px;font-size:.88rem;font-weight:700;position:relative;z-index:1;font-family:'DM Sans',sans-serif}
-    .nc-cta svg{transition:transform .2s}
-    .niche-card:hover .nc-cta svg{transform:translateX(5px)}
-    /* ── ABOUT ── */
-    .about-section{max-width:860px;margin:0 auto;padding:0 40px 100px;text-align:center}
-    .about-badge{font-family:'DM Mono',monospace;font-size:.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:2px;margin-bottom:20px;display:block}
-    .about-title{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;font-style:italic;letter-spacing:-1px;margin-bottom:20px;line-height:1.1;color:var(--white)}
-    .about-text{font-size:.97rem;color:var(--grey);line-height:1.8;margin-bottom:14px;font-family:'DM Sans',sans-serif}
-    /* ── FOOTER ── */
-    footer{border-top:1px solid var(--border);padding:60px 48px 32px;background:var(--footer)}
-    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;max-width:1280px;margin:0 auto 48px}
-    .footer-logo{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;font-style:italic;color:var(--white);margin-bottom:12px;display:block;text-decoration:none}
-    .footer-logo span{background:linear-gradient(90deg,var(--orange),var(--red));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .footer-brand p{font-size:.85rem;color:var(--grey);line-height:1.7;max-width:280px;font-family:'DM Sans',sans-serif}
-    .footer-col h4{font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:700;color:var(--white);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:16px}
-    .footer-col a{display:block;color:var(--grey);text-decoration:none;font-size:.85rem;margin-bottom:10px;transition:color .2s;font-family:'DM Sans',sans-serif}
-    .footer-col a:hover{color:var(--white)}
-    .footer-col a.o:hover{color:var(--orange)}
-    .footer-col a.g:hover{color:var(--green)}
-    .footer-col a.p:hover{color:var(--purple)}
-    .footer-col a.y:hover{color:var(--yellow)}
-    .footer-col a.r:hover{color:var(--red)}
-    .footer-bottom{max-width:1280px;margin:0 auto;border-top:1px solid var(--border);padding-top:28px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--grey);font-family:'DM Sans',sans-serif}
-    .footer-bottom a{color:var(--grey);text-decoration:none;transition:color .2s;margin-left:20px}
-    .footer-bottom a:hover{color:var(--white)}
-    /* ── RESPONSIVE ── */
-    @media(max-width:1024px){.niches-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
-    @media(max-width:768px){
-      nav{padding:14px 20px}.nav-links{display:none}
-      .hero{padding:60px 20px 50px}
-      .hero-stats{flex-wrap:wrap}.stat{padding:14px 0;flex:1;min-width:120px}
-      .utility-banner-wrap{padding:0 16px}
-      .utility-banner{padding:28px 20px;flex-direction:column;gap:20px;text-align:center;border-radius:18px}
-      .ub-left{flex-direction:column;text-align:center}
-      .ub-pills{justify-content:center}
-      .niches-section{padding:40px 16px 60px}
-      .niches-grid{grid-template-columns:1fr}
-      .about-section{padding:0 20px 60px}.about-title{font-size:2rem}
-      footer{padding:40px 20px 24px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}
-      .footer-bottom{flex-direction:column;gap:10px;text-align:center}
-    }
-      .nav-link.c-b:hover{color:#2dd4bf;border-color:rgba(45,212,191,.3)}.sf-col a.c-b:hover,.footer-col a.c-b:hover{color:#2dd4bf}
-      .blog-banner{background:linear-gradient(135deg,#0f766e,#134e4a)!important;box-shadow:0 20px 60px rgba(45,212,191,.22),0 8px 24px rgba(45,212,191,.12)!important}
-    .blog-banner:hover{box-shadow:0 28px 70px rgba(45,212,191,.32),0 12px 32px rgba(45,212,191,.18)!important}
-  </style>
-  <!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1359980555679976');
-fbq('track', 'PageView');
-</script>
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YRK4J620DC');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5101151033081308" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "WebToolsKit", "url": "https://webtoolskit.site/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "WebToolsKit", "url": "https://webtoolskit.site/", "logo": "https://webtoolskit.site/assets/brand/icon-512.png"}</script>
+<!-- wtk:head -->
+<meta name="theme-color" content="#0A0B10">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261214">
+<!-- /wtk:head -->
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="logo">Web<span>Tools</span>Kit</a>
-  <div class="nav-links">
-    <a href="about.html" class="nav-about">About</a>
-    <a href="finance/index.html" class="nav-link finance">💰 Finance</a>
-    <a href="health/index.html" class="nav-link health">🌿 Health</a>
-    <a href="freelance/index.html" class="nav-link freelance">💼 Freelance</a>
-    <a href="students/index.html" class="nav-link students">🎓 Students</a>
-    <a href="utility/index.html" class="nav-link utility">⚡ Utility</a>
-    <a href="blog/index.html" class="nav-link c-b">📝 Blog</a>
-  </div>
-  <div class="search-wrap">
-    <button class="search-btn" onclick="toggleSearch()">🔍 Search</button>
-    <div class="search-box" id="searchBox">
-      <input type="text" class="search-input" id="searchInput" placeholder="Search tools..." oninput="runSearch()"/>
-      <div class="search-results" id="searchResults"></div>
-    </div>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-eyebrow">⚡ Free Online Toolkit &nbsp;·&nbsp; 50 Tools &nbsp;·&nbsp; Zero Cost</div>
-  <h1>Tools That Solve<br/><em>Real Problems</em></h1>
-  <p class="hero-sub">Free online calculators and tools for finance, health, freelancing, students, and everyday productivity. No signup. No clutter. Just tools that work.</p>
-  <div class="hero-stats">
-    <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Free Tools</span></div>
-    <div class="stat"><span class="stat-num">5</span><span class="stat-label">Niches</span></div>
-    <div class="stat"><span class="stat-num">0₹</span><span class="stat-label">Cost</span></div>
-    <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Uses</span></div>
-  </div>
-  <a href="#tools" class="hero-cta">Explore All Tools <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<!-- wtk:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="wtk-header"><div class="wtk-header-inner"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><nav class="wtk-nav" id="wtk-nav" aria-label="Main"><a href="/finance/" data-cat="finance">Finance</a><a href="/health/" data-cat="health">Health</a><a href="/freelance/" data-cat="freelance">Freelance</a><a href="/students/" data-cat="students">Students</a><a href="/utility/" data-cat="utility">Utility</a><a href="/blog/" data-cat="blog">Guides</a></nav><div class="wtk-actions"><button class="wtk-search-btn" type="button" data-open-search aria-label="Search tools"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search tools</span><span class="wtk-kbd" data-kbd-mod>Ctrl K</span></button><button class="wtk-menu-btn" type="button" aria-controls="wtk-nav" aria-expanded="false" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
+<!-- /wtk:header -->
+<main id="main">
+<section class="hub-hero">
+  <div class="wtk-eyebrow">50 free tools · No sign-up</div>
+  <h1>Clear answers for <span class="wtk-grad">everyday decisions.</span></h1>
+  <p class="lede">Calculators and tools for money, health, freelancing, study and daily life. Fast, private and free. Your numbers stay in your browser.</p>
+  <button class="hub-search" type="button" data-open-search aria-label="Search all tools"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Try “EMI”, “BMI”, “attendance” or “word count”</span><span class="wtk-kbd" data-kbd-mod>Ctrl K</span></button>
+  <div class="hub-proof"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free, with no limits</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Nothing to install</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Built for India, useful anywhere</span></div>
 </section>
 
-<!-- UTILITY BANNER CARD -->
-<div class="utility-banner-wrap">
-  <a href="utility/index.html" class="utility-banner">
-    <div class="ub-left">
-      <div class="ub-icon">⚡</div>
-      <div class="ub-text">
-        <div class="ub-tag">// Utility Tools</div>
-        <div class="ub-title">14 Free Everyday Tools</div>
-        <div class="ub-desc">Word Counter · QR Generator · Password Checker · Pomodoro Timer · Unit Converter · Age Calculator & more</div>
-        <div class="ub-pills">
-          <span class="ub-pill">No Signup</span>
-          <span class="ub-pill">100% Free</span>
-          <span class="ub-pill">Works Instantly</span>
-          <span class="ub-pill">14 Tools</span>
-        </div>
-      </div>
-    </div>
-    <div class="ub-right">
-      <div class="ub-cta">Explore Utility Tools <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </div>
-  </a>
-</div>
-
-<!-- BLOG BANNER CARD -->
-<div class="utility-banner-wrap" style="margin-top:24px">
-  <a href="blog/index.html" class="utility-banner blog-banner">
-    <div class="ub-left">
-      <div class="ub-icon">📝</div>
-      <div class="ub-text">
-        <div class="ub-tag">// Guides &amp; Blog</div>
-        <div class="ub-title">Read the Why Behind the Numbers</div>
-        <div class="ub-desc">Plain-language guides with worked examples. Start with the 75% attendance rule in Indian colleges.</div>
-        <div class="ub-pills">
-          <span class="ub-pill">New Guide</span>
-          <span class="ub-pill">Worked Examples</span>
-          <span class="ub-pill">Sources Cited</span>
-        </div>
-      </div>
-    </div>
-    <div class="ub-right">
-      <div class="ub-cta">Read the Guides <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </div>
-  </a>
-</div>
-
-<!-- NICHE CARDS -->
-<section class="niches-section" id="tools">
-  <div class="section-label">// Explore by Category</div>
-  <div class="niches-grid">
-
-    <a href="finance/index.html" class="niche-card card-finance">
-      <div class="nc-glow"></div>
-      <div class="nc-header"><div class="nc-icon">💰</div><span class="nc-count">11 Tools</span></div>
-      <div class="nc-tag">Finance</div>
-      <div class="nc-title">Finance Tools</div>
-      <div class="nc-desc">Master your money with EMI calculators, SIP planners, salary hike tools, and smart budget allocators.</div>
-      <div class="tool-pills">
-        <span class="tool-pill">EMI Calculator</span><span class="tool-pill">SIP Returns</span>
-        <span class="tool-pill">Salary Hike</span><span class="tool-pill">Rent vs Buy</span>
-        <span class="tool-pill">+7 more</span>
-      </div>
-      <div class="nc-cta">Explore Finance Tools <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="health/index.html" class="niche-card card-health">
-      <div class="nc-glow"></div>
-      <div class="nc-header"><div class="nc-icon">🌿</div><span class="nc-count">8 Tools</span></div>
-      <div class="nc-tag">Health</div>
-      <div class="nc-title">Health Tools</div>
-      <div class="nc-desc">Know your body better with BMI, TDEE, water intake, sleep cycle, and calorie calculators backed by science.</div>
-      <div class="tool-pills">
-        <span class="tool-pill">BMI Calculator</span><span class="tool-pill">TDEE</span>
-        <span class="tool-pill">Sleep Cycle</span><span class="tool-pill">Calorie Burn</span>
-        <span class="tool-pill">+4 more</span>
-      </div>
-      <div class="nc-cta">Explore Health Tools <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="freelance/index.html" class="niche-card card-freelance">
-      <div class="nc-glow"></div>
-      <div class="nc-header"><div class="nc-icon">💼</div><span class="nc-count">8 Tools</span></div>
-      <div class="nc-tag">Freelance</div>
-      <div class="nc-title">Freelance Tools</div>
-      <div class="nc-desc">Know your worth, price your work, and grow your income with rate calculators, invoice generators, and profit tools.</div>
-      <div class="tool-pills">
-        <span class="tool-pill">Rate Calculator</span><span class="tool-pill">Invoice Generator</span>
-        <span class="tool-pill">Project Profit</span><span class="tool-pill">+5 more</span>
-      </div>
-      <div class="nc-cta">Explore Freelance Tools <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-    <a href="students/index.html" class="niche-card card-students">
-      <div class="nc-glow"></div>
-      <div class="nc-header"><div class="nc-icon">🎓</div><span class="nc-count">9 Tools</span></div>
-      <div class="nc-tag">Students</div>
-      <div class="nc-title">Student Tools</div>
-      <div class="nc-desc">Study smarter with NEET study planner, CGPA calculators, attendance trackers, and scholarship eligibility checkers.</div>
-      <div class="tool-pills">
-        <span class="tool-pill">NEET Planner</span><span class="tool-pill">CGPA Calculator</span>
-        <span class="tool-pill">Attendance</span><span class="tool-pill">+6 more</span>
-      </div>
-      <div class="nc-cta">Explore Student Tools <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
-    </a>
-
-  </div>
+<section class="hub-section" aria-labelledby="h-cats">
+  <div class="hub-section-head"><div><h2 id="h-cats">Browse by category</h2><p>Five focused toolkits. Pick the one that matches the question you have today.</p></div></div>
+  <div class="cat-grid"><a class="cat-card" data-cat="finance" href="/finance/"><span class="k-ico" aria-hidden="true">💰</span><span class="k-count">11 tools</span><h3>Finance</h3><p>EMI, SIP, salary hikes, rent vs buy and household budgets.</p><div class="k-tools"><span>EMI</span><span>SIP Returns</span><span>Currency Converter</span><span>Salary Hike</span><span>+7 more</span></div></a><a class="cat-card" data-cat="health" href="/health/"><span class="k-ico" aria-hidden="true">🌿</span><span class="k-count">8 tools</span><h3>Health</h3><p>BMI, TDEE, body fat, sleep cycles, water and pregnancy dates.</p><div class="k-tools"><span>BMI</span><span>Water Intake</span><span>Sleep Cycle</span><span>Calorie Burn</span><span>+4 more</span></div></a><a class="cat-card" data-cat="freelance" href="/freelance/"><span class="k-ico" aria-hidden="true">💼</span><span class="k-count">8 tools</span><h3>Freelance</h3><p>Rates, invoices, project profit, appraisals and notice periods.</p><div class="k-tools"><span>Freelance Rate</span><span>Notice Period</span><span>Side Hustle Income</span><span>Invoice Generator</span><span>+4 more</span></div></a><a class="cat-card" data-cat="students" href="/students/"><span class="k-ico" aria-hidden="true">🎓</span><span class="k-count">9 tools</span><h3>Students</h3><p>Attendance, CGPA, marks needed, NEET and study planners.</p><div class="k-tools"><span>NEET Study Planner 2026</span><span>CGPA</span><span>Percentage &amp; Grade</span><span>Study Planner</span><span>+5 more</span></div></a><a class="cat-card" data-cat="utility" href="/utility/"><span class="k-ico" aria-hidden="true">⚡</span><span class="k-count">14 tools</span><h3>Utility</h3><p>Word counter, QR codes, passwords, units and time zones.</p><div class="k-tools"><span>Meeting Cost</span><span>Pomodoro Timer</span><span>Reading Time Estimator</span><span>Word &amp; Character Counter</span><span>+10 more</span></div></a></div>
 </section>
 
-<!-- ABOUT -->
-<section class="about-section" id="about">
-  <span class="about-badge">// About WebToolsKit</span>
-  <div class="about-title">Built for Real People,<br/>Solving Real Problems</div>
-  <p class="about-text">WebToolsKit is a free online toolkit — a collection of 50 calculators and tools built for everyday people — students, freelancers, professionals, and curious minds. Every tool is designed to be fast, accurate, and completely free to use without any signup or subscription.</p>
-  <p class="about-text">From calculating your EMI before taking a loan, to finding out how many classes you can skip while staying above 75% attendance — these tools exist because we believe useful software should be accessible to everyone.</p>
+<section class="hub-section" aria-labelledby="h-pop">
+  <div class="hub-section-head"><div><h2 id="h-pop">Most-used tools</h2><p>The calculators people come back to every week.</p></div><a href="#" data-open-search>Search all 50 →</a></div>
+  <div class="tool-grid"><a class="t-card" data-cat="finance" href="/finance/emi-calculator"><div class="t-top"><span class="t-ico" aria-hidden="true">💸</span><span class="t-tag">Finance</span></div><h3>EMI Calculator</h3><p>Calculate your monthly EMI for home, car, or personal loans instantly.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="finance" href="/finance/sip-calculator"><div class="t-top"><span class="t-ico" aria-hidden="true">📈</span><span class="t-tag">Finance</span></div><h3>SIP Returns Calculator</h3><p>Find out how much your monthly SIP investment will grow over time.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="health" href="/health/bmi-calculator"><div class="t-top"><span class="t-ico" aria-hidden="true">⚖️</span><span class="t-tag">Health</span></div><h3>BMI Calculator</h3><p>Calculate your Body Mass Index and find out if you are in a healthy weight range.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="freelance" href="/freelance/invoice-generator"><div class="t-top"><span class="t-ico" aria-hidden="true">🧾</span><span class="t-tag">Freelance</span></div><h3>Invoice Generator</h3><p>Create professional invoices for your freelance projects instantly.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/cgpa-calculator"><div class="t-top"><span class="t-ico" aria-hidden="true">🎓</span><span class="t-tag">Students</span></div><h3>CGPA Calculator</h3><p>Calculate your CGPA from semester grades and credit hours instantly.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="students" href="/students/attendance-calculator"><div class="t-top"><span class="t-ico" aria-hidden="true">✅</span><span class="t-tag">Students</span></div><h3>Attendance Calculator</h3><p>Check if you meet the 75% attendance requirement and how many classes you can skip.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="utility" href="/utility/word-counter"><div class="t-top"><span class="t-ico" aria-hidden="true">✍️</span><span class="t-tag">Utility</span></div><h3>Word &amp; Character Counter</h3><p>Count words, characters, sentences, and reading time in real time as you type.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="t-card" data-cat="utility" href="/utility/qr-generator"><div class="t-top"><span class="t-ico" aria-hidden="true">📱</span><span class="t-tag">Utility</span></div><h3>QR Code Generator</h3><p>Generate QR codes for any URL, text, email, or phone number instantly.</p><span class="t-go">Open tool <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a href="index.html" class="footer-logo">Web<span>Tools</span>Kit</a>
-      <p>Free online toolkit — 50 calculators across 5 niches. No signup, no cost, no clutter. Built for real people solving real problems.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Tools</h4>
-      <a href="finance/index.html" class="o">💰 Finance Tools</a>
-      <a href="health/index.html" class="g">🌿 Health Tools</a>
-      <a href="freelance/index.html" class="p">💼 Freelance Tools</a>
-      <a href="students/index.html" class="y">🎓 Student Tools</a>
-      <a href="utility/index.html" class="r">⚡ Utility Tools</a>
-      <a href="blog/index.html" class="c-b">📝 Blog Guides</a>
-    </div>
-    <div class="footer-col">
-      <h4>Legal</h4>
-      <a href="legal/privacy-policy.html">Privacy Policy</a>
-      <a href="legal/disclaimer.html">Disclaimer</a>
-      <a href="legal/terms-conditions.html">Terms & Conditions</a>
-      <a href="legal/contact.html">Contact Us</a>
-      <a href="legal/copyright.html">Copyright</a>
-      <a href="legal/affiliate-disclosure.html">Affiliate Disclosure</a>
-    </div>
-    <div class="footer-col">
-      <h4>Quick Links</h4>
-      <a href="about.html">About Us</a>
-      <a href="students/neet-study-planner.html">NEET Study Planner</a>
-      <a href="finance/emi-calculator.html">EMI Calculator</a>
-      <a href="health/bmi-calculator.html">BMI Calculator</a>
-      <a href="utility/qr-generator.html">QR Generator</a>
-    </div>
+<section class="hub-section" aria-labelledby="h-guide">
+  <div class="hub-section-head"><div><h2 id="h-guide">Guides</h2><p>Plain-language explainers with worked examples and sources.</p></div><a href="/blog/">All guides →</a></div>
+  <a class="guide-card" href="/blog/75-percent-attendance-rule"><div class="g-body"><span class="wtk-eyebrow" style="--accent:var(--c-blog)">Guide · Students</span><h3>The 75% attendance rule in Indian colleges</h3><p>How the rule works, who it applies to and how to calculate the classes you can miss.</p><span class="wtk-btn wtk-btn-ghost">Read the guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div><div class="g-art" aria-hidden="true">75%</div></a>
+</section>
+
+<section class="hub-section" aria-labelledby="h-why">
+  <div class="hub-section-head"><div><h2 id="h-why">Why people trust WebToolsKit</h2></div></div>
+  <div class="value-grid">
+    <div class="value"><div class="v-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Private by design</h3><p>Every calculation runs in your browser. We don't ask for an account and we don't store what you type.</p></div>
+    <div class="value"><div class="v-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Formulas you can check</h3><p>Each tool explains how it works, with the formula and worked examples, so you can see where a number comes from.</p></div>
+    <div class="value"><div class="v-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Made for real life in India</h3><p>Rupees, lakhs and crores, Indian BMI cut-offs, SPPU attendance rules and GST invoices, all built in.</p></div>
   </div>
-  <div class="footer-bottom">
-    <span>© 2026 WebToolsKit. All rights reserved.</span>
-    <div>
-      <a href="legal/privacy-policy.html">Privacy</a>
-      <a href="legal/terms-conditions.html">Terms</a>
-      <a href="legal/contact.html">Contact</a>
-    </div>
-  </div>
-</footer>
-
-
-<script>
-var tools=[
-  {name:'Guide: The 75% Attendance Rule',icon:'📝',url:'blog/75-percent-attendance-rule.html',tags:'attendance 75 rule guide blog condonation shortage'},
-  {name:'EMI Calculator',icon:'💰',url:'finance/emi-calculator.html',tags:'emi loan home car personal'},
-  {name:'SIP Calculator',icon:'📈',url:'finance/sip-calculator.html',tags:'sip mutual fund investment graph'},
-  {name:'Fuel Cost Calculator',icon:'⛽',url:'finance/fuel-cost.html',tags:'petrol fuel cost miles km bike'},
-  {name:'Currency Converter',icon:'💱',url:'finance/currency-converter.html',tags:'currency convert exchange rate'},
-  {name:'Tip Calculator',icon:'🍽️',url:'finance/tip-calculator.html',tags:'tip restaurant bill'},
-  {name:'Salary Hike Calculator',icon:'💼',url:'finance/salary-hike.html',tags:'salary hike appraisal increment'},
-  {name:'Rent vs Buy Calculator',icon:'🏠',url:'finance/rent-vs-buy.html',tags:'rent buy house property'},
-  {name:'Grocery Budget Planner',icon:'🛒',url:'finance/grocery-budget.html',tags:'grocery budget food shopping'},
-  {name:'Wedding Budget Calculator',icon:'💍',url:'finance/wedding-budget.html',tags:'wedding budget marriage cost indian'},
-  {name:'Education Cost Planner',icon:'🎓',url:'finance/education-planner.html',tags:'education college fees tuition masters'},
-  {name:'BMI Calculator',icon:'⚖️',url:'health/bmi-calculator.html',tags:'bmi body mass index weight height'},
-  {name:'Ideal Weight Calculator',icon:'⚖️',url:'health/ideal-weight.html',tags:'ideal weight age height men women'},
-  {name:'Body Fat Calculator',icon:'💪',url:'health/body-fat.html',tags:'body fat percentage visceral navy'},
-  {name:'Sleep Cycle Calculator',icon:'😴',url:'health/sleep-cycle.html',tags:'sleep cycle hours wake up time'},
-  {name:'Pregnancy Due Date',icon:'🤰',url:'health/pregnancy-due-date.html',tags:'pregnancy due date weeks lmp'},
-  {name:'Calorie Burn Calculator',icon:'🔥',url:'health/calorie-burn.html',tags:'calorie burn exercise'},
-  {name:'Attendance Calculator',icon:'✅',url:'students/attendance-calculator.html',tags:'attendance viit vit sppu klu ecap bunk'},
-  {name:'NEET Study Planner',icon:'🧪',url:'students/neet-study-planner.html',tags:'neet study planner schedule weak subjects'},
-  {name:'Student Loan Calculator',icon:'🎓',url:'students/student-loan.html',tags:'student loan emi credila sbi hdfc'},
-  {name:'Scholarship Checker',icon:'🏆',url:'students/scholarship-checker.html',tags:'scholarship eligibility bk merit'},
-  {name:'Percentage Grade Calculator',icon:'📊',url:'students/percentage-grade.html',tags:'percentage grade marks cgpa'},
-  {name:'Career Aptitude Quiz',icon:'🎯',url:'students/career-aptitude.html',tags:'career aptitude quiz path test'},
-  {name:'Word Counter',icon:'📝',url:'utility/word-counter.html',tags:'word count characters live email'},
-  {name:'Readability Score',icon:'📖',url:'utility/readability-score.html',tags:'flesch kincaid readability score'},
-  {name:'Password Checker',icon:'🔒',url:'utility/password-checker.html',tags:'password strength checker secure'},
-  {name:'Plagiarism Checker',icon:'🔍',url:'utility/plagiarism-checker.html',tags:'plagiarism similarity checker documents'},
-  {name:'QR Code Generator',icon:'📱',url:'utility/qr-generator.html',tags:'qr code generator url'},
-  {name:'Meeting Cost Calculator',icon:'⏱️',url:'utility/meeting-cost.html',tags:'meeting cost productivity timer'},
-];
-
-function toggleSearch(){
-  var box=document.getElementById('searchBox');
-  box.classList.toggle('open');
-  if(box.classList.contains('open')){
-    document.getElementById('searchInput').focus();
-    runSearch();
-  }
-}
-
-document.addEventListener('click',function(e){
-  var wrap=document.querySelector('.search-wrap');
-  if(wrap && !wrap.contains(e.target)) document.getElementById('searchBox').classList.remove('open');
-});
-
-function runSearch(){
-  var q=document.getElementById('searchInput').value.toLowerCase();
-  var res=document.getElementById('searchResults');
-  if(!q){res.innerHTML='<div class="search-empty">Type to search 50 free tools...</div>';return;}
-  var matches=tools.filter(function(t){return t.name.toLowerCase().includes(q)||t.tags.includes(q);});
-  if(!matches.length){res.innerHTML='<div class="search-empty">No tools found for "'+q+'"</div>';return;}
-  res.innerHTML=matches.slice(0,8).map(function(t){
-    return '<a href="'+t.url+'" class="search-item"><span class="search-item-icon">'+t.icon+'</span>'+t.name+'</a>';
-  }).join('');
-}
-</script>
+</section>
+</main>
+<!-- wtk:footer -->
+<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p>50 free calculators and tools for money, health, work and study. No sign-up, nothing to install, and your inputs stay in your browser.</p></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>
+<script src="/assets/js/site.js?v=20261214" defer></script>
+<!-- /wtk:footer -->
 </body>
 </html>

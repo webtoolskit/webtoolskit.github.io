@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects (ignored by GitHub Pages).
+# Docs: https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Affiliate links were removed in Dec 2026; the old disclosure page points to the disclaimer.
+/legal/affiliate-disclosure.html  /legal/disclaimer  301
+/legal/affiliate-disclosure       /legal/disclaimer  301

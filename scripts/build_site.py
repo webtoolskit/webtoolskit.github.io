@@ -37,7 +37,7 @@ CATS = {c['id']: c for c in DATA['categories']}
 TOOLS = DATA['tools']
 GUIDES = DATA['guides']
 TODAY = datetime.date.today().isoformat()
-ASSET_V = '20261214d'
+ASSET_V = '20261214e'
 
 KNOWN_HOSTS = ['https://webtoolskit.github.io', 'https://webtoolskit.site', 'https://www.webtoolskit.site']
 

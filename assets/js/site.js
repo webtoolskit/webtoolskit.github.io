@@ -176,6 +176,45 @@
     }
   });
 
+  /* Calculators: results only when the person presses Calculate (or Enter).
+     Buttons carry data-wtk-calc="fnName"; those functions are wrapped so typing,
+     sliders, toggles or page load cannot run them. */
+  var calcBtns = document.querySelectorAll('[data-wtk-calc]');
+  if (calcBtns.length) {
+    var calcArmed = false;
+    var guarded = {};
+    calcBtns.forEach(function (b) {
+      b.getAttribute('data-wtk-calc').split(/\s+/).forEach(function (name) {
+        var fn = window[name];
+        if (typeof fn !== 'function' || guarded[name]) return;
+        guarded[name] = true;
+        window[name] = function () { if (!calcArmed) return; return fn.apply(this, arguments); };
+      });
+    });
+    document.addEventListener('click', function (ev) {
+      var b = ev.target.closest && ev.target.closest('[data-wtk-calc]');
+      if (!b) return;
+      calcArmed = true;
+      setTimeout(function () { calcArmed = false; }, 0);
+      document.querySelectorAll('.wtk-stale').forEach(function (el) { el.classList.remove('wtk-stale'); });
+    }, true);
+    var main = document.getElementById('main') || document.body;
+    main.addEventListener('keydown', function (ev) {
+      var t = ev.target;
+      if (ev.key !== 'Enter' || !t.matches || !t.matches('input:not([type=checkbox]):not([type=radio]):not([type=button]),select')) return;
+      var b = calcBtns[0];
+      ev.preventDefault();
+      b.click();
+    });
+    var markStale = function (ev) {
+      var t = ev.target;
+      if (!t.matches || !t.matches('input,select,textarea')) return;
+      document.querySelectorAll('.result-card.show,.results.show,#result.show').forEach(function (el) { el.classList.add('wtk-stale'); });
+    };
+    main.addEventListener('input', markStale);
+    main.addEventListener('change', markStale);
+  }
+
   /* Footer year */
   var y = $('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();

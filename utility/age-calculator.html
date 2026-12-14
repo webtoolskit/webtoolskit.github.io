@@ -215,7 +215,7 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=20261214d">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261214e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://webtoolskit.site/"}, {"@type": "ListItem", "position": 2, "name": "Utility", "item": "https://webtoolskit.site/utility/"}, {"@type": "ListItem", "position": 3, "name": "Age Calculator", "item": "https://webtoolskit.site/utility/age-calculator"}]}</script>
 <!-- /wtk:head -->
 </head>
@@ -237,10 +237,10 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 <div class="calc-card">
   <h2>Date of Birth</h2>
   <div class="input-grid">
-    <div class="input-group"><label for="dob">Date of Birth</label><input type="date" id="dob" class="no-prefix" oninput="calcAge()"/></div>
-    <div class="input-group"><label for="asOf">Calculate Age As Of</label><input type="date" id="asOf" class="no-prefix" oninput="calcAge()"/></div>
+    <div class="input-group"><label for="dob">Date of Birth</label><input type="date" id="dob" class="no-prefix"/></div>
+    <div class="input-group"><label for="asOf">Calculate Age As Of</label><input type="date" id="asOf" class="no-prefix"/></div>
   </div>
-</div>
+<button type="button" class="calc-btn wtk-calc-btn" data-wtk-calc="calcAge" onclick="calcAge()">Calculate age →</button></div>
 <div class="result-card" id="result">
   <div class="result-label">You Are</div>
   <div class="result-main" id="ageMain" style="font-size:3rem">0 Years</div>
@@ -276,8 +276,8 @@ src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>
 
 </main>
 <!-- wtk:footer -->
-<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p><p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p><a class="wtk-footer-mail" href="mailto:contact@webtoolskit.site"><svg class="ic" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg?v=20261214d#mail"/></svg> contact@webtoolskit.site</a></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span class="wtk-footer-meta"><a href="/legal/privacy-policy#consent" data-consent-settings>Privacy and cookie settings</a><span>Estimates only. Not financial, medical or legal advice.</span></span></div></div></footer>
-<script src="/assets/js/site.js?v=20261214d" defer></script>
+<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p><p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p><a class="wtk-footer-mail" href="mailto:contact@webtoolskit.site"><svg class="ic" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg?v=20261214e#mail"/></svg> contact@webtoolskit.site</a></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span class="wtk-footer-meta"><a href="/legal/privacy-policy#consent" data-consent-settings>Privacy and cookie settings</a><span>Estimates only. Not financial, medical or legal advice.</span></span></div></div></footer>
+<script src="/assets/js/site.js?v=20261214e" defer></script>
 <!-- /wtk:footer -->
 <script>
 function calcAge(){
@@ -304,7 +304,7 @@ function calcAge(){
   document.getElementById('result').classList.add('show');
 }
 const t=new Date();document.getElementById('asOf').valueAsDate=t;
-const d=new Date(t);d.setFullYear(d.getFullYear()-25);document.getElementById('dob').value=d.toISOString().split('T')[0];calcAge();
+const d=new Date(t);d.setFullYear(d.getFullYear()-25);document.getElementById('dob').value=d.toISOString().split('T')[0];
 </script>
 
 </body>

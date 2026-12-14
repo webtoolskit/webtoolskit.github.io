@@ -155,9 +155,14 @@ def footer_html():
     )
 
 
-def head_extras(rel, title, has_og_image):
+OLD_HOST_REDIRECT = ('<script>(function(l){if(/github\\.io$/.test(l.hostname)){var p=l.pathname.replace(/index\\.html$/,"").replace(/\\.html$/,"");'
+                     'l.replace("' + SITE_URL.split('://')[0] + '://"+"' + SITE_URL.split('://')[1] + '"+p+l.search+l.hash);}})(location);</script>')
+
+
+def head_extras(rel, title, has_og_image, desc=None, has_og_title=True):
     parts = [
         '<!-- wtk:head -->',
+        OLD_HOST_REDIRECT,
         '<meta name="theme-color" content="#000000">',
         '<meta name="color-scheme" content="dark">',
         '<link rel="icon" href="/favicon.ico" sizes="48x48">',
@@ -168,8 +173,24 @@ def head_extras(rel, title, has_og_image):
         '<link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>',
         f'<link rel="stylesheet" href="/assets/css/site.css?v={ASSET_V}">',
     ]
+    if not has_og_title:
+        url = abs_url(page_path(rel))
+        parts += ['<meta property="og:type" content="website">', '<meta property="og:site_name" content="WebToolsKit">',
+                  f'<meta property="og:url" content="{url}">', f'<meta property="og:title" content="{e(title)}">',
+                  '<meta name="twitter:card" content="summary_large_image">']
+        if desc:
+            parts.append(f'<meta property="og:description" content="{e(desc)}">')
     if not has_og_image:
         parts.append(f'<meta property="og:image" content="{abs_url("/assets/og-default.png")}">')
+    tool = next((t for t in TOOLS if tool_rel(t) == rel), None)
+    if tool:
+        app = {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': tool['name'], 'url': abs_url(tool_href(tool)),
+               'description': desc or tool['desc'], 'applicationCategory': 'UtilitiesApplication' if tool['cat'] == 'utility' else
+               {'finance': 'FinanceApplication', 'health': 'HealthApplication', 'freelance': 'BusinessApplication', 'students': 'EducationalApplication'}[tool['cat']],
+               'operatingSystem': 'Any (runs in the browser)', 'browserRequirements': 'Requires JavaScript',
+               'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'INR'},
+               'publisher': {'@type': 'Organization', 'name': 'WebToolsKit', 'url': abs_url('/')}}
+        parts.append('<script type="application/ld+json">' + json.dumps(app, ensure_ascii=False) + '</script>')
     crumbs = breadcrumbs(rel, title)
     if crumbs:
         items = [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': abs_url(p)} for i, (n, p) in enumerate(crumbs)]
@@ -335,9 +356,11 @@ def build_blog():
 <section class="hub-section" style="padding-top:12px" aria-labelledby="h-allg"><h2 id="h-allg" class="sr-only">All guides</h2><div class="tool-grid">{cards}</div></section>
 <section class="prose-card hub-section" style="padding-top:24px"><div><h2>How these guides are written</h2>
 <p>Each guide starts from the official rule or circular, explains it in everyday language and walks through real examples. Where colleges or boards differ, we say so and link to the source. Guides are reviewed when the rules change.</p></div></section>'''
-    return page_shell('blog/index.html', 'Guides: Plain-Language Help for Students | WebToolsKit',
-                      'Plain-language guides for Indian students: the 75% attendance rule, CGPA to percentage, grades and class, with worked examples and sources.',
-                      body, active='blog', data_cat='blog')
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'WebToolsKit guides', 'url': abs_url('/blog/'),
+          'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': abs_url(guide_href(g)), 'name': g['name']} for i, g in enumerate(GUIDES)]}}
+    return page_shell('blog/index.html', 'Guides for Students: Marks, CGPA, Attendance & More',
+                      'Plain-language guides for Indian students and everyday money and health questions, with worked examples, tables and sources.',
+                      body, active='blog', data_cat='blog', jsonld=[ld])
 
 
 def build_404():
@@ -370,8 +393,13 @@ def sync_page(rel):
     d = rel.split('/')[0] if '/' in rel else None
     active = d if d in CATS or d == 'blog' else None
     title = html.unescape(re.search(r'<title>(.*?)</title>', s, re.S).group(1)).strip()
-    has_og = bool(re.search(r'property="og:image"(?![^>]*wtk)', s.split('<!-- wtk:head -->')[0]))
-    s = replace_block(s, 'head', head_extras(rel, title, has_og))
+    pre = s.split('<!-- wtk:head -->')[0]
+    has_og = bool(re.search(r'property="og:image"(?![^>]*wtk)', pre))
+    has_og_title = bool(re.search(r'property="og:title"', pre))
+    dm = re.search(r'<meta name="description" content="(.*?)"', s)
+    desc = html.unescape(dm.group(1)) if dm else None
+    s = replace_block(s, 'head', head_extras(rel, title, has_og, desc, has_og_title))
+    s = s.replace('src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1"/>', 'src="https://www.facebook.com/tr?id=1359980555679976&ev=PageView&noscript=1" alt=""/>')
     s = replace_block(s, 'header', header_html(active))
     s = replace_block(s, 'footer', footer_html())
     s = rewrite_urls(s, rel)

@@ -3,8 +3,8 @@
 # WebToolsKit
 
 50 free calculators and tools for money, health, freelancing, study and
-everyday tasks. Live at **https://webtoolskit.github.io/**, moving to
-**webtoolskit.site** on Cloudflare (see [DEPLOY.md](DEPLOY.md)).
+everyday tasks. Live at **https://webtoolskit.site** on Cloudflare Pages
+(set-up steps in [DEPLOY.md](DEPLOY.md)).
 
 ## Structure
 
@@ -25,7 +25,7 @@ data/site.json             Tool and guide list: drives search, hubs and footer
 data/category-content.json Intro copy for category hubs
 scripts/build_site.py      Syncs header/footer/head, hubs, sitemap, site URL
 site.config.json           The one place the site address is set
-_headers _redirects wrangler.jsonc .assetsignore   Cloudflare config
+_headers _redirects         Cloudflare Pages headers and redirects
 ```
 
 ## Adding a tool

@@ -25,20 +25,20 @@ const WTKCharts = (() => {
   };
   const hexToRgb = (h) => { h = h.replace('#', ''); if (h.length === 3) h = h.split('').map(x => x + x).join(''); const n = parseInt(h, 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255].join(','); };
   const C = {
-    bg:       '#0F121A',
-    card:     '#131620',
-    border:   '#242838',
-    white:    '#F4F5FA',
-    grey:     '#9196AD',
-    light:    '#CFD2E0',
-    yellow:   css('--accent', '#8B7CFF'),
-    yellow2:  css('--accent-2', '#38BDF8'),
-    teal:     '#38BDF8',
-    teal2:    '#0EA5E9',
-    red:      '#FB7185',
-    purple:   '#8B7CFF',
+    bg:       '#070D1A',
+    card:     '#0C1527',
+    border:   '#1C2A48',
+    white:    '#FFFFFF',
+    grey:     '#9AA4B8',
+    light:    '#E5E5E5',
+    yellow:   '#D88A08',
+    yellow2:  '#6684D6',
+    teal:     '#3FA88C',
+    teal2:    '#6684D6',
+    red:      '#FF7A7A',
+    purple:   '#B676C9',
   };
-  const RGB1 = hexToRgb(C.yellow.startsWith('#') ? C.yellow : '#8B7CFF');
+  const RGB1 = hexToRgb(C.yellow.startsWith('#') ? C.yellow : '#D88A08');
 
   // ── Global Chart.js defaults ───────────────────────────────────────
   const applyGlobalDefaults = () => {

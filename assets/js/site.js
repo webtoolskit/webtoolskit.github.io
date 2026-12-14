@@ -158,6 +158,24 @@
     }
   }
 
+  /* Consent: reopen Google's certified consent message (AdSense Privacy & messaging) when it is active */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('[data-consent-settings]');
+    if (!a || !window.googlefc || !window.googlefc.showRevocationMessage) return;
+    ev.preventDefault();
+    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+    window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage);
+  });
+
+  /* Scrollable tables and charts: make them reachable by keyboard (WCAG 2.1.1) */
+  var scrollN = 0;
+  document.querySelectorAll('.tbl-wrap,.qa-wrap,figure.chart,.content-card table,main table').forEach(function (el) {
+    if (el.scrollWidth > el.clientWidth + 1 && !el.hasAttribute('tabindex')) {
+      el.setAttribute('tabindex', '0');
+      if (!el.getAttribute('aria-label') && !el.getAttribute('role')) { scrollN++; el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Scrollable table ' + scrollN); }
+    }
+  });
+
   /* Footer year */
   var y = $('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();

@@ -37,7 +37,7 @@ CATS = {c['id']: c for c in DATA['categories']}
 TOOLS = DATA['tools']
 GUIDES = DATA['guides']
 TODAY = datetime.date.today().isoformat()
-ASSET_V = '20261214c'
+ASSET_V = '20261214d'
 
 KNOWN_HOSTS = ['https://webtoolskit.github.io', 'https://webtoolskit.site', 'https://www.webtoolskit.site']
 
@@ -142,14 +142,14 @@ def footer_html():
         '<div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a>'
         '<p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p>'
         '<p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p>'
-        f'<a class="wtk-footer-mail" href="{page_path("legal/contact.html")}">{glyph("mail", 16)} Write to us</a></div>'
+        f'<a class="wtk-footer-mail" href="mailto:contact@webtoolskit.site">{glyph("mail", 16)} contact@webtoolskit.site</a></div>'
         f'<div><h2>Tools</h2><ul>{tools}<li><a href="/blog/">Guides</a></li></ul></div>'
         f'<div><h2>Popular</h2><ul>{pop}</ul></div>'
         f'<div><h2>Company</h2><ul><li><a href="{page_path("about.html")}">About</a></li><li><a href="{page_path("legal/contact.html")}">Contact</a></li>'
         f'<li><a href="{page_path("legal/privacy-policy.html")}">Privacy policy</a></li><li><a href="{page_path("legal/terms-conditions.html")}">Terms &amp; conditions</a></li>'
         f'<li><a href="{page_path("legal/disclaimer.html")}">Disclaimer</a></li><li><a href="{page_path("legal/copyright.html")}">Copyright</a></li></ul></div>'
         '</div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span>'
-        '<span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>\n'
+        f'<span class="wtk-footer-meta"><a href="{page_path("legal/privacy-policy.html")}#consent" data-consent-settings>Privacy and cookie settings</a><span>Estimates only. Not financial, medical or legal advice.</span></span></div></div></footer>\n'
         f'<script src="/assets/js/site.js?v={ASSET_V}" defer></script>\n'
         '<!-- /wtk:footer -->'
     )
@@ -309,7 +309,8 @@ def build_category(c, title, desc, prose):
   <p>{e(c["lede"])}</p>
   <nav class="chips" aria-label="Categories">{chips}</nav>
 </section>
-<section class="hub-section" style="padding-top:12px" aria-label="{c["name"]} tools">
+<section class="hub-section" style="padding-top:12px" aria-labelledby="h-all">
+  <h2 id="h-all" class="sr-only">All {c["name"].lower()} tools</h2>
   <div class="tool-grid">{"".join(tool_card(t) for t in ts)}</div>
 </section>
 {f'<section class="prose-card hub-section" style="padding-top:24px"><div>{prose}</div></section>' if prose else ''}'''
@@ -331,7 +332,7 @@ def build_blog():
   <h1>The why behind <span class="acc">the numbers</span></h1>
   <p>Plain-language guides with worked examples, so you understand the rules before you use the calculator. Every guide cites its sources.</p>
 </section>
-<section class="hub-section" style="padding-top:12px" aria-label="All guides"><div class="tool-grid">{cards}</div></section>
+<section class="hub-section" style="padding-top:12px" aria-labelledby="h-allg"><h2 id="h-allg" class="sr-only">All guides</h2><div class="tool-grid">{cards}</div></section>
 <section class="prose-card hub-section" style="padding-top:24px"><div><h2>How these guides are written</h2>
 <p>Each guide starts from the official rule or circular, explains it in everyday language and walks through real examples. Where colleges or boards differ, we say so and link to the source. Guides are reviewed when the rules change.</p></div></section>'''
     return page_shell('blog/index.html', 'Guides: Plain-Language Help for Students | WebToolsKit',
@@ -347,7 +348,7 @@ def build_404():
   <p>The link may be old or mistyped. Search for the tool you need, or pick a category below.</p>
   <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px"><button class="wtk-btn wtk-btn-primary" type="button" data-open-search>{ICON_SEARCH} Search tools</button><a class="wtk-btn wtk-btn-ghost" href="/">Go to homepage</a></div>
 </section>
-<section class="hub-section" style="padding-top:8px" aria-label="Categories"><div class="tool-grid">{cards}</div></section>'''
+<section class="hub-section" style="padding-top:8px" aria-labelledby="h-cat404"><h2 id="h-cat404" class="sr-only">Categories</h2><div class="tool-grid">{cards}</div></section>'''
     return page_shell('404.html', 'Page not found | WebToolsKit', 'The page you were looking for could not be found.', body, robots='noindex')
 
 

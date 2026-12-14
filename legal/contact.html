@@ -30,11 +30,15 @@
     .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:36px}
     .contact-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;transition:border-color .2s}
     .contact-card:hover{border-color:rgba(252,163,17,.3)}
-    .cc-icon{font-size:1.6rem;margin-bottom:10px}
+    .cc-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#FCA311;background:linear-gradient(150deg,#14213D,#0C1527);border:1px solid rgba(252,163,17,.3);margin-bottom:14px}
+    .mail-card{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid rgba(252,163,17,.35);border-radius:16px;padding:20px 24px;margin-bottom:24px}
+    .mail-card a{color:#FCA311;font-weight:700;font-size:1.05rem;text-decoration:none}
+    .mail-card a:hover{text-decoration:underline}
+    .mail-card span{color:var(--light);font-size:.9rem}
     .contact-card h3{font-family:var(--font-sans);font-weight:700;margin-bottom:6px;color:var(--white);font-size:1rem}
     .contact-card p{font-size:.84rem;color:var(--grey);font-family:var(--font-sans);line-height:1.6}
     .form-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:36px}
-    .form-label{font-family:var(--font-mono);font-size:.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:2px;margin-bottom:24px;display:block}
+    .form-label{font-weight:600;font-family:var(--font-mono);font-size:.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:2px;margin-bottom:24px;display:block}
     .form-group{margin-bottom:18px}
     .form-group label{display:block;font-size:.84rem;font-weight:600;color:var(--grey);margin-bottom:7px;font-family:var(--font-sans)}
     .form-group input,.form-group select,.form-group textarea{width:100%;background:#070D1A;border:1px solid var(--border);border-radius:12px;padding:13px 16px;color:var(--white);font-size:.95rem;font-family:var(--font-sans);outline:none;transition:border-color .2s}
@@ -58,7 +62,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=20261214c">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261214d">
 <meta property="og:image" content="https://webtoolskit.site/assets/og-default.png">
 <!-- /wtk:head -->
 </head>
@@ -76,24 +80,26 @@
   <div class="page-date">We typically respond within 24–48 hours</div>
   <div class="divider"></div>
 
+  <div class="mail-card"><div class="cc-icon" aria-hidden="true" style="margin:0"><svg width="24" height="24"><use href="/assets/icons.svg#mail"/></svg></div><div><span>Email us directly</span><br><a href="mailto:contact@webtoolskit.site">contact@webtoolskit.site</a></div></div>
+  <h2 class="sr-only">How we can help</h2>
   <div class="contact-grid">
     <div class="contact-card">
-      <div class="cc-icon">🐛</div>
+      <div class="cc-icon" aria-hidden="true"><svg width="24" height="24"><use href="/assets/icons.svg#bug"/></svg></div>
       <h3>Report a Bug</h3>
       <p>Found a broken tool or incorrect result? Let us know and we'll fix it fast.</p>
     </div>
     <div class="contact-card">
-      <div class="cc-icon">💡</div>
+      <div class="cc-icon" aria-hidden="true"><svg width="24" height="24"><use href="/assets/icons.svg#lightbulb"/></svg></div>
       <h3>Suggest a Tool</h3>
       <p>Have a tool idea? Share it with us — we might build it next!</p>
     </div>
     <div class="contact-card">
-      <div class="cc-icon">🤝</div>
+      <div class="cc-icon" aria-hidden="true"><svg width="24" height="24"><use href="/assets/icons.svg#handshake"/></svg></div>
       <h3>Partnerships</h3>
       <p>Interested in advertising or collaboration? Reach out to discuss.</p>
     </div>
     <div class="contact-card">
-      <div class="cc-icon">⚖️</div>
+      <div class="cc-icon" aria-hidden="true"><svg width="24" height="24"><use href="/assets/icons.svg#scale"/></svg></div>
       <h3>Legal Enquiries</h3>
       <p>For copyright, privacy, or legal concerns please use this form.</p>
     </div>
@@ -101,19 +107,19 @@
 
   <!-- REAL FORMSPREE FORM -->
   <div class="form-card">
-    <span class="form-label">Send Us a Message</span>
+    <h2 class="form-label">Send us a message</h2>
     <form id="contactForm">
       <div class="form-group">
-        <label>Your Name *</label>
-        <input type="text" name="name" placeholder="Your full name" required/>
+        <label for="cf-name">Your Name *</label>
+        <input type="text" id="cf-name" name="name" autocomplete="name" placeholder="Your full name" required/>
       </div>
       <div class="form-group">
-        <label>Email Address *</label>
-        <input type="email" name="email" placeholder="your@email.com" required/>
+        <label for="cf-email">Email Address *</label>
+        <input type="email" id="cf-email" name="email" autocomplete="email" placeholder="your@email.com" required/>
       </div>
       <div class="form-group">
-        <label>Subject</label>
-        <select name="subject">
+        <label for="cf-subject">Subject</label>
+        <select id="cf-subject" name="subject">
           <option>Bug Report</option>
           <option>Tool Suggestion</option>
           <option>Partnership Enquiry</option>
@@ -123,11 +129,11 @@
         </select>
       </div>
       <div class="form-group">
-        <label>Message *</label>
-        <textarea name="message" placeholder="Describe your query in detail..." required></textarea>
+        <label for="cf-message">Message *</label>
+        <textarea id="cf-message" name="message" placeholder="Describe your query in detail..." required></textarea>
       </div>
       <!-- Honeypot spam protection -->
-      <input type="text" name="_gotcha" style="display:none"/>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"/>
       <button type="submit" class="submit-btn" id="submitBtn">Send Message →</button>
       <div class="success-msg" id="successMsg">
         ✅ Message sent successfully! We'll get back to you within 24–48 hours.
@@ -141,8 +147,8 @@
 
 </main>
 <!-- wtk:footer -->
-<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p><p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p><a class="wtk-footer-mail" href="/legal/contact"><svg class="ic" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg?v=20261214c#mail"/></svg> Write to us</a></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span>Estimates only. Not financial, medical or legal advice.</span></div></div></footer>
-<script src="/assets/js/site.js?v=20261214c" defer></script>
+<footer class="wtk-footer"><div class="wtk-footer-inner"><div class="wtk-footer-grid"><div class="wtk-footer-brand"><a class="wtk-brand" href="/" aria-label="WebToolsKit home"><img src="/assets/brand/logo-mark.svg" width="34" height="34" alt=""><span>WebTools<b>Kit</b></span></a><p class="wtk-footer-tag">Clear answers for <em>everyday decisions.</em></p><p>50 free calculators for money, health, work and study. No sign-up, nothing to install, and what you type stays in your browser.</p><a class="wtk-footer-mail" href="mailto:contact@webtoolskit.site"><svg class="ic" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg?v=20261214d#mail"/></svg> contact@webtoolskit.site</a></div><div><h2>Tools</h2><ul><li><a href="/finance/">Finance tools</a></li><li><a href="/health/">Health tools</a></li><li><a href="/freelance/">Freelance tools</a></li><li><a href="/students/">Students tools</a></li><li><a href="/utility/">Utility tools</a></li><li><a href="/blog/">Guides</a></li></ul></div><div><h2>Popular</h2><ul><li><a href="/finance/emi-calculator">EMI Calculator</a></li><li><a href="/finance/sip-calculator">SIP Returns Calculator</a></li><li><a href="/health/bmi-calculator">BMI Calculator</a></li><li><a href="/freelance/invoice-generator">Invoice Generator</a></li><li><a href="/students/cgpa-calculator">CGPA Calculator</a></li><li><a href="/students/attendance-calculator">Attendance Calculator</a></li><li><a href="/utility/word-counter">Word &amp; Character Counter</a></li><li><a href="/utility/qr-generator">QR Code Generator</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/legal/contact">Contact</a></li><li><a href="/legal/privacy-policy">Privacy policy</a></li><li><a href="/legal/terms-conditions">Terms &amp; conditions</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li><li><a href="/legal/copyright">Copyright</a></li></ul></div></div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span><span class="wtk-footer-meta"><a href="/legal/privacy-policy#consent" data-consent-settings>Privacy and cookie settings</a><span>Estimates only. Not financial, medical or legal advice.</span></span></div></div></footer>
+<script src="/assets/js/site.js?v=20261214d" defer></script>
 <!-- /wtk:footer -->
 
 <script>

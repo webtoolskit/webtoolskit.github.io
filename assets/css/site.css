@@ -499,3 +499,6 @@ ins.adsbygoogle{display:block;margin:24px auto;max-width:var(--max)}
 .wtk-footer-mail .ic{color:var(--gold)}
 .ha-chip-ico{color:var(--gold)}
 .ha-chip-ico svg{display:block}
+.wtk-footer-meta{display:flex;flex-wrap:wrap;gap:8px 20px}
+.wtk-footer-meta a{font-size:.82rem;color:var(--text-2)}
+.tool-breadcrumb a{display:inline-flex;align-items:center;gap:6px}.tool-breadcrumb a svg{color:var(--gold)}

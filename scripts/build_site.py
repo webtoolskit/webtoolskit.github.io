@@ -37,7 +37,7 @@ CATS = {c['id']: c for c in DATA['categories']}
 TOOLS = DATA['tools']
 GUIDES = DATA['guides']
 TODAY = datetime.date.today().isoformat()
-ASSET_V = '20261214g'
+ASSET_V = '20261215a'
 
 KNOWN_HOSTS = ['https://webtoolskit.github.io', 'https://webtoolskit.site', 'https://www.webtoolskit.site']
 
@@ -148,7 +148,8 @@ def footer_html():
         f'<div><h2>Company</h2><ul><li><a href="{page_path("about.html")}">About</a></li><li><a href="{page_path("legal/contact.html")}">Contact</a></li>'
         f'<li><a href="{page_path("legal/privacy-policy.html")}">Privacy policy</a></li><li><a href="{page_path("legal/terms-conditions.html")}">Terms &amp; conditions</a></li>'
         f'<li><a href="{page_path("legal/disclaimer.html")}">Disclaimer</a></li><li><a href="{page_path("legal/copyright.html")}">Copyright</a></li></ul></div>'
-        '</div><div class="wtk-footer-bottom"><span>© <span data-year>2026</span> WebToolsKit. All rights reserved.</span>'
+        '</div><div class="wtk-footer-bottom"><span class="wtk-footer-legal"><span>© <span data-year>2026</span> Content Cottage. All rights reserved.</span>'
+        '<span>webtoolskit.site is a product of Content Cottage</span></span>'
         f'<span class="wtk-footer-meta"><a href="{page_path("legal/privacy-policy.html")}#consent" data-consent-settings>Privacy and cookie settings</a><span>Estimates only. Not financial, medical or legal advice.</span></span></div></div></footer>\n'
         f'<script src="/assets/js/site.js?v={ASSET_V}" defer></script>\n'
         '<!-- /wtk:footer -->'
@@ -312,7 +313,8 @@ def build_home():
 </section>'''
     jsonld = [
         {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'WebToolsKit', 'url': abs_url('/')},
-        {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'WebToolsKit', 'url': abs_url('/'), 'logo': abs_url('/assets/brand/icon-512.png')},
+        {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'WebToolsKit', 'url': abs_url('/'), 'logo': abs_url('/assets/brand/icon-512.png'),
+         'parentOrganization': {'@type': 'Organization', 'name': 'Content Cottage', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru', 'addressRegion': 'Karnataka', 'addressCountry': 'IN'}}},
     ]
     return page_shell('index.html', 'WebToolsKit: 50 Free Online Calculators and Tools',
                       'Free calculators and tools for money, health, freelancing, students and everyday tasks. EMI, SIP, BMI, CGPA, attendance, word counter and more. No sign-up.',

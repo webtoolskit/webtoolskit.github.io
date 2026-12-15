@@ -548,3 +548,5 @@ body{background-image:
 /* Footer strip bleeds full width without widening the page */
 .wtk-footer{overflow:hidden;overflow:clip}
 .wtk-footer::before{top:0}
+/* Footer legal line: copyright + Content Cottage ownership, stacked */
+.wtk-footer-legal{display:flex;flex-direction:column;gap:4px}

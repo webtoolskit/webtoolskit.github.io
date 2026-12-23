@@ -1,0 +1,298 @@
+{
+ "about.html": {
+  "hash": "e64dc8c779b49573",
+  "date": "2026-12-15"
+ },
+ "blog/75-percent-attendance-rule.html": {
+  "hash": "b6bba97e405c5f40",
+  "date": "2026-12-15"
+ },
+ "blog/cgpa-to-percentage.html": {
+  "hash": "76e40110713b669f",
+  "date": "2026-12-15"
+ },
+ "blog/characters-to-words.html": {
+  "hash": "9251b3fc3bcd6d21",
+  "date": "2026-12-15"
+ },
+ "blog/education-loan-emi.html": {
+  "hash": "f0e60cd9b477b25c",
+  "date": "2026-12-15"
+ },
+ "blog/flesch-reading-ease.html": {
+  "hash": "bb58825d347832db",
+  "date": "2026-12-15"
+ },
+ "blog/how-to-calculate-percentage-of-marks.html": {
+  "hash": "9fb660091a456f30",
+  "date": "2026-12-15"
+ },
+ "blog/ideal-weight-for-height-chart.html": {
+  "hash": "7b4be5966ca85c1b",
+  "date": "2026-12-15"
+ },
+ "blog/index.html": {
+  "hash": "cdf142ec92f08019",
+  "date": "2026-12-15"
+ },
+ "blog/meta-title-description-length.html": {
+  "hash": "6c2c249f2c0cc3d8",
+  "date": "2026-12-15"
+ },
+ "blog/passing-marks.html": {
+  "hash": "ced2f220915f0987",
+  "date": "2026-12-15"
+ },
+ "blog/percentage-grades-and-classes.html": {
+  "hash": "80e92628bbb8ea4c",
+  "date": "2026-12-15"
+ },
+ "blog/sgpa-to-percentage.html": {
+  "hash": "5865a59efa4f1637",
+  "date": "2026-12-15"
+ },
+ "finance/currency-converter.html": {
+  "hash": "e1bc8ad7abb63522",
+  "date": "2026-12-23"
+ },
+ "finance/education-planner.html": {
+  "hash": "74fea37768cae9ec",
+  "date": "2026-12-15"
+ },
+ "finance/emi-calculator.html": {
+  "hash": "23f6553928d2e1b4",
+  "date": "2026-12-23"
+ },
+ "finance/fuel-cost.html": {
+  "hash": "ce16342d953c3e80",
+  "date": "2026-12-15"
+ },
+ "finance/grocery-budget.html": {
+  "hash": "d6bfc2f6e3f66c8d",
+  "date": "2026-12-15"
+ },
+ "finance/index.html": {
+  "hash": "4f7f051056cac20c",
+  "date": "2026-12-15"
+ },
+ "finance/rent-vs-buy.html": {
+  "hash": "fbf6fd55cf2776c4",
+  "date": "2026-12-23"
+ },
+ "finance/salary-hike.html": {
+  "hash": "aeb93e986917d954",
+  "date": "2026-12-23"
+ },
+ "finance/sip-calculator.html": {
+  "hash": "800b64d633be8f6c",
+  "date": "2026-12-15"
+ },
+ "finance/subscription-trap.html": {
+  "hash": "c81ec18dc1dcc09e",
+  "date": "2026-12-23"
+ },
+ "finance/tip-calculator.html": {
+  "hash": "4052efb2de3f56f0",
+  "date": "2026-12-23"
+ },
+ "finance/wedding-budget.html": {
+  "hash": "a796e3733fa06484",
+  "date": "2026-12-15"
+ },
+ "freelance/appraisal-simulator.html": {
+  "hash": "dc961785a000b281",
+  "date": "2026-12-23"
+ },
+ "freelance/client-worth.html": {
+  "hash": "824cfa22468760fd",
+  "date": "2026-12-23"
+ },
+ "freelance/freelance-rate.html": {
+  "hash": "daac1ae4e437e984",
+  "date": "2026-12-23"
+ },
+ "freelance/index.html": {
+  "hash": "8ffa765ff695ebd9",
+  "date": "2026-12-15"
+ },
+ "freelance/invoice-generator.html": {
+  "hash": "4c034df3d556bfed",
+  "date": "2026-12-23"
+ },
+ "freelance/notice-period.html": {
+  "hash": "b3cf7cc2d150a8a1",
+  "date": "2026-12-23"
+ },
+ "freelance/project-profit.html": {
+  "hash": "b63f7e689260ee7d",
+  "date": "2026-12-23"
+ },
+ "freelance/side-hustle.html": {
+  "hash": "55d7ea24fed8c12d",
+  "date": "2026-12-23"
+ },
+ "freelance/wfh-cost.html": {
+  "hash": "84fdc48ba0c8deea",
+  "date": "2026-12-23"
+ },
+ "health/bmi-calculator.html": {
+  "hash": "c44258e1ea9b8378",
+  "date": "2026-12-15"
+ },
+ "health/body-fat.html": {
+  "hash": "a5080dd72c56051d",
+  "date": "2026-12-23"
+ },
+ "health/calorie-burn.html": {
+  "hash": "17cbc8a94c7406df",
+  "date": "2026-12-23"
+ },
+ "health/ideal-weight.html": {
+  "hash": "884052e57f40c149",
+  "date": "2026-12-15"
+ },
+ "health/index.html": {
+  "hash": "bda86cfc2721109f",
+  "date": "2026-12-15"
+ },
+ "health/pregnancy-due-date.html": {
+  "hash": "984f9d4666e59354",
+  "date": "2026-12-23"
+ },
+ "health/sleep-cycle.html": {
+  "hash": "51d84a27c6c55e98",
+  "date": "2026-12-15"
+ },
+ "health/tdee-calculator.html": {
+  "hash": "e9d0d5f2a75bdc6e",
+  "date": "2026-12-23"
+ },
+ "health/water-intake.html": {
+  "hash": "c447bd5e6d682b90",
+  "date": "2026-12-23"
+ },
+ "index.html": {
+  "hash": "a068674a300e048c",
+  "date": "2026-12-15"
+ },
+ "legal/contact.html": {
+  "hash": "35a2fd56aeb6c442",
+  "date": "2026-12-15"
+ },
+ "legal/copyright.html": {
+  "hash": "0ec890648943dfd4",
+  "date": "2026-12-15"
+ },
+ "legal/disclaimer.html": {
+  "hash": "ebe5ba1ea4edc76e",
+  "date": "2026-12-15"
+ },
+ "legal/privacy-policy.html": {
+  "hash": "2f4fa5f98272d09c",
+  "date": "2026-12-15"
+ },
+ "legal/terms-conditions.html": {
+  "hash": "123e98e10baeb886",
+  "date": "2026-12-15"
+ },
+ "students/attendance-calculator.html": {
+  "hash": "d96d627e61f02187",
+  "date": "2026-12-23"
+ },
+ "students/career-aptitude.html": {
+  "hash": "4000363e27e7546d",
+  "date": "2026-12-23"
+ },
+ "students/cgpa-calculator.html": {
+  "hash": "cbbdc3d48439fab6",
+  "date": "2026-12-23"
+ },
+ "students/index.html": {
+  "hash": "148887709794e030",
+  "date": "2026-12-15"
+ },
+ "students/marks-needed.html": {
+  "hash": "6922363674bba39f",
+  "date": "2026-12-23"
+ },
+ "students/neet-study-planner.html": {
+  "hash": "7e0644d739670cdf",
+  "date": "2026-12-15"
+ },
+ "students/percentage-grade.html": {
+  "hash": "bad30d41232cb80f",
+  "date": "2026-12-23"
+ },
+ "students/scholarship-checker.html": {
+  "hash": "c8e7b97583f05fc4",
+  "date": "2026-12-23"
+ },
+ "students/student-loan.html": {
+  "hash": "a0956b45bca8f4c2",
+  "date": "2026-12-15"
+ },
+ "students/study-planner.html": {
+  "hash": "71a50ca37f8fe002",
+  "date": "2026-12-15"
+ },
+ "utility/age-calculator.html": {
+  "hash": "64e21689294cd9fc",
+  "date": "2026-12-23"
+ },
+ "utility/hashtag-generator.html": {
+  "hash": "84002b911453ae7f",
+  "date": "2026-12-23"
+ },
+ "utility/index.html": {
+  "hash": "5bb44a8fe0b2a965",
+  "date": "2026-12-15"
+ },
+ "utility/meeting-cost.html": {
+  "hash": "1ed6904f1d85ff71",
+  "date": "2026-12-23"
+ },
+ "utility/meta-checker.html": {
+  "hash": "c843adb6b5b00d00",
+  "date": "2026-12-23"
+ },
+ "utility/password-checker.html": {
+  "hash": "7a385cfc2e4aa2a1",
+  "date": "2026-12-23"
+ },
+ "utility/plagiarism-checker.html": {
+  "hash": "c5976ace2cfebe22",
+  "date": "2026-12-23"
+ },
+ "utility/pomodoro-timer.html": {
+  "hash": "3ea17933b751c9d9",
+  "date": "2026-12-23"
+ },
+ "utility/qr-generator.html": {
+  "hash": "e0ce288a785b3ed1",
+  "date": "2026-12-23"
+ },
+ "utility/readability-score.html": {
+  "hash": "4a86d40caa7326a5",
+  "date": "2026-12-23"
+ },
+ "utility/reading-time.html": {
+  "hash": "8bb69fadc470d1fa",
+  "date": "2026-12-23"
+ },
+ "utility/roman-numeral.html": {
+  "hash": "64c3da5f846d0ca6",
+  "date": "2026-12-23"
+ },
+ "utility/timezone-converter.html": {
+  "hash": "c348cc56b44ab4af",
+  "date": "2026-12-23"
+ },
+ "utility/unit-converter.html": {
+  "hash": "5fceae4c1f64cf47",
+  "date": "2026-12-23"
+ },
+ "utility/word-counter.html": {
+  "hash": "680169603d8f0caf",
+  "date": "2026-12-23"
+ }
+}

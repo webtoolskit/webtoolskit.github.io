@@ -22,9 +22,11 @@ Usage:  python3 scripts/build_site.py
 Needs only the Python 3 standard library.
 """
 import datetime
+import hashlib
 import html
 import json
 import os
+import posixpath
 import re
 import sys
 
@@ -37,7 +39,7 @@ CATS = {c['id']: c for c in DATA['categories']}
 TOOLS = DATA['tools']
 GUIDES = DATA['guides']
 TODAY = datetime.date.today().isoformat()
-ASSET_V = '20261215a'
+ASSET_V = '20261223a'
 
 KNOWN_HOSTS = ['https://webtoolskit.github.io', 'https://webtoolskit.site', 'https://www.webtoolskit.site']
 
@@ -409,6 +411,30 @@ def sync_page(rel):
     return True
 
 
+def clean_links(s, rel):
+    """Point <a href> links straight at the final address (/finance/emi-calculator, not emi-calculator.html).
+
+    Cloudflare redirects /page.html and /index.html, so a link that keeps the
+    extension sends visitors and Googlebot through a redirect.
+    """
+    base = '/' + posixpath.dirname(rel)
+
+    def fix(m):
+        target, frag = m.group(2), m.group(3) or ''
+        path = posixpath.normpath(posixpath.join(base, target)).lstrip('/')
+        if not os.path.exists(os.path.join(ROOT, path)):
+            raise SystemExit(f'{rel}: broken internal link {target}')
+        return m.group(1) + page_path(path) + frag + '"'
+    return re.sub(r'(<a\b[^>]*?\bhref=")(?!https?:|//|mailto:|tel:)([^"#?]+\.html)([#?][^"]*)?"', fix, s)
+
+
+def protect_emails(s):
+    """Stop Cloudflare turning email links into /cdn-cgi/l/email-protection, which crawlers see as a 404."""
+    s = s.replace('<!--email_off-->\n', '').replace('<!--/email_off-->\n', '')
+    s = re.sub(r'(<body[^>]*>\n?)', lambda m: m.group(1).rstrip('\n') + '\n<!--email_off-->\n', s, count=1)
+    return s.replace('</body>', '<!--/email_off-->\n</body>', 1)
+
+
 def rewrite_urls(s, rel):
     """Point every absolute self-URL at SITE_URL and apply the clean-URL setting."""
     def fix(m):
@@ -424,6 +450,7 @@ def rewrite_urls(s, rel):
                     path += '.html'
                 return SITE_URL + path
         return url
+    s = protect_emails(clean_links(s, rel))
     return re.sub(r'https://(?:www\.)?webtoolskit\.(?:github\.io|site)[^"\'\s<)]*', fix, s)
 
 
@@ -450,13 +477,38 @@ def all_pages():
     return sorted(out)
 
 
+def content_hash(s):
+    """Fingerprint of what a reader sees in a page, ignoring the shared header, footer, scripts and markup."""
+    m = re.search(r'<main\b.*?</main>', s, re.S)
+    body = re.sub(r'<(script|style|svg)\b.*?</\1>', ' ', m.group(0) if m else s, flags=re.S)
+    text = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', body)).split())
+    head = ''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', s, re.S))
+    return hashlib.sha256((head + text).encode('utf-8')).hexdigest()[:16]
+
+
+def last_modified(pages):
+    """Date each page's own content last changed. Google ignores <lastmod> when every page claims today."""
+    p = os.path.join(ROOT, 'data', 'lastmod.json')
+    old = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    new = {}
+    for r in pages:
+        h = content_hash(open(os.path.join(ROOT, r), encoding='utf-8').read())
+        new[r] = old[r] if old.get(r, {}).get('hash') == h else {'hash': h, 'date': TODAY}
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write(json.dumps(new, indent=1) + '\n')
+    return {r: v['date'] for r, v in new.items()}
+
+
 def write_sitemap(pages):
+    pages = [r for r in pages if r not in NOINDEX]
+    for r in pages:
+        if re.search(r'<meta name="robots"[^>]*noindex', open(os.path.join(ROOT, r), encoding='utf-8').read()):
+            raise SystemExit(f'{r} is marked noindex but would be listed in the sitemap')
+    dates = last_modified(pages)
     prio = lambda r: '1.0' if r == 'index.html' else '0.9' if r.endswith('/index.html') else '0.3' if r.startswith('legal/') else '0.8'
     rows = []
     for r in pages:
-        if r in NOINDEX:
-            continue
-        rows.append(f'  <url><loc>{abs_url(page_path(r))}</loc><lastmod>{TODAY}</lastmod><priority>{prio(r)}</priority></url>')
+        rows.append(f'  <url><loc>{abs_url(page_path(r))}</loc><lastmod>{dates[r]}</lastmod><priority>{prio(r)}</priority></url>')
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(rows) + '\n</urlset>\n'
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(xml)
     open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n')

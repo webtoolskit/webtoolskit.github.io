@@ -113,3 +113,12 @@ both work and that `www` redirects.
 After any of these changes, run `python3 scripts/build_site.py`. If you edit
 `site.css` or `site.js`, also bump `ASSET_V` in the script so browsers fetch
 the new version.
+
+---
+
+## The old github.io address
+
+The `CNAME` file tells GitHub Pages that this site's address is `webtoolskit.site`,
+so GitHub redirects `webtoolskit.github.io/...` to the same page on the new domain.
+Keep the file, and keep GitHub Pages switched on. Without it GitHub serves a second
+copy of every page, which competes with this site in Google.

@@ -550,3 +550,12 @@ body{background-image:
 .wtk-footer::before{top:0}
 /* Footer legal line: copyright + Content Cottage ownership, stacked */
 .wtk-footer-legal{display:flex;flex-direction:column;gap:4px}
+
+/* Worked examples and reference tables on tool pages */
+.wtk-example .tbl-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--border);border-radius:14px}
+.wtk-example .qa-table{width:100%;border-collapse:collapse;min-width:480px}
+.wtk-example .qa-table th{font-family:var(--font-mono);font-size:.72rem;color:var(--grey);text-transform:uppercase;letter-spacing:.8px;padding:12px 14px;border-bottom:1px solid var(--border);text-align:left}
+.wtk-example .qa-table td{font-size:.9rem;color:var(--light);padding:12px 14px;border-bottom:1px solid rgba(28,42,72,.6);line-height:1.6}
+.wtk-example .qa-table td:first-child{color:var(--white);font-weight:600}
+.wtk-example .qa-table tr:last-child td{border-bottom:none}
+.wtk-example p+p{margin-top:12px}

@@ -21,3 +21,9 @@
   Cache-Control: public, max-age=604800
 /wtk-charts.js
   Cache-Control: public, max-age=86400
+
+# The *.pages.dev copies are for previews only. Keep them out of Google.
+https://webtoolskit.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.webtoolskit.pages.dev/*
+  X-Robots-Tag: noindex

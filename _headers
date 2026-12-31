@@ -1,12 +1,17 @@
 # Cloudflare Pages response headers (ignored by GitHub Pages).
 # Docs: https://developers.cloudflare.com/pages/configuration/headers/
 
+# Content-Security-Policy allows any HTTPS source instead of a list of domains, on
+# purpose: Google changes the AdSense domains and does not support domain allowlists
+# (https://support.google.com/adsense/answer/16283098). The pages use inline scripts
+# and onclick handlers, so 'unsafe-inline' has to stay.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   X-Frame-Options: SAMEORIGIN
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https: wss:; frame-src 'self' data: blob: https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'; upgrade-insecure-requests
 
 # Fonts and brand files never change in place: cache for a year.
 /assets/fonts/*
